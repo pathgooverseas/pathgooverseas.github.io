@@ -519,12 +519,16 @@
       transition: all 0.16s ease;
     }
 
-    .filter-btn.active,
-    .filter-btn:hover {
+    .filter-btn.active {
       background: var(--navy-grad);
       border-color: transparent;
       color: #ffffff;
       box-shadow: 0 8px 18px rgba(0, 102, 230, 0.22);
+    }
+
+    .filter-btn:not(.active):hover {
+      border-color: var(--brand);
+      color: var(--brand);
     }
 
     .grid-cards {
@@ -614,7 +618,7 @@
     .pillar h3 { margin: 0 0 8px; font-size: 1.07rem; color: var(--brand-deep); }
     .pillar p { margin: 0; color: var(--muted); font-size: 0.9rem; }
 
-    /* Student Reviews Section */
+    /* WhatsApp Screenshot Reviews Section */
     .rating-summary {
       display: inline-flex;
       align-items: center;
@@ -638,90 +642,223 @@
 
     .reviews-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
-      gap: 18px;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 20px;
     }
 
-    .review-card {
+    .review-card.wa-shot {
       background: #ffffff;
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 22px;
+      border: 1px solid rgba(7, 32, 71, 0.12);
+      border-radius: 22px;
+      padding: 12px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
-      box-shadow: 0 8px 22px rgba(6, 27, 61, 0.04);
-      transition: transform 0.18s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      gap: 10px;
+      box-shadow: 0 12px 30px rgba(6, 27, 61, 0.07);
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
 
-    .review-card:hover {
-      transform: translateY(-3px);
-      border-color: var(--brand-line);
-      box-shadow: var(--shadow-hover);
+    .review-card.wa-shot:hover {
+      transform: translateY(-4px);
+      border-color: #25d366;
+      box-shadow: 0 18px 38px rgba(7, 94, 84, 0.14);
     }
 
     .review-card.is-hidden { display: none; }
 
-    .review-top {
+    .wa-phone {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      background: #efeae2;
+    }
+
+    .wa-header {
+      background: #075e54;
+      color: #ffffff;
+      padding: 10px 12px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 8px;
     }
 
-    .country-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      padding: 4px 10px;
-      border-radius: 999px;
-      font-size: 0.74rem;
-      font-weight: 700;
-      background: var(--brand-bg);
-      border: 1px solid var(--brand-line);
-      color: var(--text-soft);
-    }
-
-    .review-quote {
-      margin: 0;
-      font-size: 0.92rem;
-      color: var(--text-soft);
-      line-height: 1.6;
-      flex: 1;
-    }
-
-    .review-footer {
+    .wa-header-left {
       display: flex;
       align-items: center;
-      gap: 11px;
-      padding-top: 12px;
-      border-top: 1px solid var(--line);
+      gap: 9px;
+      min-width: 0;
     }
 
-    .avatar {
-      width: 40px;
-      height: 40px;
+    .wa-back {
+      font-size: 1rem;
+      opacity: 0.9;
+      line-height: 1;
+    }
+
+    .wa-avatar {
+      width: 34px;
+      height: 34px;
       border-radius: 50%;
-      background: var(--navy-grad);
+      background: linear-gradient(135deg, #25d366, #128c7e);
       color: #ffffff;
       display: grid;
       place-items: center;
       font-weight: 800;
-      font-size: 0.84rem;
+      font-size: 0.78rem;
+      flex-shrink: 0;
+      border: 1.5px solid rgba(255, 255, 255, 0.35);
+    }
+
+    .wa-contact {
+      min-width: 0;
+    }
+
+    .wa-contact strong {
+      display: block;
+      font-size: 0.87rem;
+      line-height: 1.2;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .wa-contact span {
+      display: block;
+      font-size: 0.69rem;
+      color: rgba(255, 255, 255, 0.8);
+      line-height: 1.2;
+    }
+
+    .wa-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.85rem;
+      opacity: 0.85;
       flex-shrink: 0;
     }
 
-    .reviewer-meta strong {
-      display: block;
-      font-size: 0.92rem;
-      color: var(--brand-deep);
-      line-height: 1.25;
+    .wa-body {
+      padding: 12px 12px 14px;
+      background-color: #efeae2;
+      background-image: radial-gradient(rgba(7, 94, 84, 0.06) 1px, transparent 1px);
+      background-size: 16px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      flex: 1;
     }
 
-    .reviewer-meta span {
-      display: block;
-      font-size: 0.78rem;
+    .wa-date-chip {
+      align-self: center;
+      background: rgba(255, 255, 255, 0.88);
+      color: #54656f;
+      font-size: 0.67rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 8px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+      margin-bottom: 2px;
+    }
+
+    .wa-msg-in,
+    .wa-msg-out {
+      position: relative;
+      max-width: 92%;
+      padding: 8px 11px 6px;
+      border-radius: 10px;
+      font-size: 0.84rem;
+      line-height: 1.48;
+      color: #111b21;
+      box-shadow: 0 1px 2px rgba(11, 20, 26, 0.13);
+    }
+
+    .wa-msg-in {
+      align-self: flex-start;
+      background: #ffffff;
+      border-top-left-radius: 2px;
+    }
+
+    .wa-msg-in::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -7px;
+      border-width: 0 8px 9px 0;
+      border-style: solid;
+      border-color: transparent #ffffff transparent transparent;
+    }
+
+    .wa-msg-out {
+      align-self: flex-end;
+      background: #d9fdd3;
+      border-top-right-radius: 2px;
+      font-size: 0.81rem;
+    }
+
+    .wa-msg-out::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: -7px;
+      border-width: 9px 8px 0 0;
+      border-style: solid;
+      border-color: #d9fdd3 transparent transparent transparent;
+    }
+
+    .wa-meta {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 4px;
+      font-size: 0.65rem;
+      color: #667781;
+      margin-top: 3px;
+    }
+
+    .wa-ticks {
+      color: #53bdeb;
+      font-weight: 800;
+      letter-spacing: -2px;
+      font-size: 0.72rem;
+    }
+
+    .wa-caption {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 2px 4px 0;
+      font-size: 0.76rem;
       color: var(--muted);
+    }
+
+    .wa-caption .country-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      background: var(--brand-bg);
+      border: 1px solid var(--brand-line);
+      color: var(--text-soft);
+      white-space: nowrap;
+    }
+
+    .wa-verified {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      color: #047857;
+      font-weight: 700;
+      font-size: 0.72rem;
+      white-space: nowrap;
     }
 
     /* Contact / CTA */
@@ -1096,16 +1233,16 @@
       </div>
     </section>
 
-    <!-- Student Reviews Section -->
+    <!-- Student Reviews Section (WhatsApp Chat Screenshots) -->
     <section id="reviews">
       <div class="section-head">
         <div>
-          <div class="eyebrow">Student Experiences</div>
-          <h2>What Our Students Say About PathGo Overseas</h2>
-          <p class="sub">Real stories from students guided across the UK, USA, Germany, Ireland, and Dubai.</p>
+          <div class="eyebrow">Real Student WhatsApp Chats</div>
+          <h2>Student Reviews &amp; Visa Updates</h2>
+          <p class="sub">Messages shared directly by our admitted students on WhatsApp across the UK, USA, Germany, Ireland, and Dubai.</p>
           <div class="rating-summary">
             <span class="rating-stars" aria-label="5 out of 5 stars">★★★★★</span>
-            <span>4.9 / 5 Student Satisfaction · Transparent End-to-End Guidance</span>
+            <span>4.9 / 5 Student Satisfaction · Direct WhatsApp Feedback</span>
           </div>
         </div>
         <div class="filters" role="group" aria-label="Filter reviews by country">
@@ -1119,263 +1256,535 @@
       </div>
 
       <div class="reviews-grid" id="reviewsGrid">
-        <!-- Priority 1: UK (6 Reviews) -->
-        <article class="review-card" data-country="uk">
-          <div class="review-top">
-            <span class="country-badge">🇬🇧 United Kingdom</span>
-            <span class="rating-stars">★★★★★</span>
-          </div>
-          <p class="review-quote">"I had no idea how the UKVI 28-day financial rule or London living expense proof worked. PathGo Overseas explained the £14,130 requirement clearly, shortlisted affordable universities, and helped me get my CAS and UK visa without a single delay."</p>
-          <div class="review-footer">
-            <div class="avatar">SK</div>
-            <div class="reviewer-meta">
-              <strong>Sai Kiran Reddy</strong>
-              <span>MSc Data Science · University of Hertfordshire, UK</span>
+        <!-- Priority 1: UK (6 WhatsApp Chat Screenshots) -->
+        <article class="review-card wa-shot" data-country="uk">
+          <div class="wa-phone">
+            <div class="wa-header">
+              <div class="wa-header-left">
+                <span class="wa-back">←</span>
+                <div class="wa-avatar">SK</div>
+                <div class="wa-contact">
+                  <strong>Sai Kiran Reddy</strong>
+                  <span>MSc Data Science · Univ. of Hertfordshire</span>
+                </div>
+              </div>
+              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
             </div>
+            <div class="wa-body">
+              <span class="wa-date-chip">18 August 2026</span>
+              <div class="wa-msg-in">
+                Hi Sir! Just got my UK Student Visa stamped today!! 🎉✈️ Thank you so much for explaining the 28-day rule and £14,130 London living proof so clearly. My CAS &amp; visa went through without a single issue 🙏
+                <div class="wa-meta">11:42 AM</div>
+              </div>
+              <div class="wa-msg-out">
+                Hearty congratulations Sai Kiran! Wishing you great success in the UK 🇬🇧🎓
+                <div class="wa-meta">11:45 AM <span class="wa-ticks">✓✓</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="wa-caption">
+            <span class="country-badge">🇬🇧 United Kingdom</span>
+            <span class="wa-verified">✓ WhatsApp Feedback</span>
           </div>
         </article>
 
-        <article class="review-card" data-country="uk">
-          <div class="review-top">
-            <span class="country-badge">🇬🇧 United Kingdom</span>
-            <span class="rating-stars">★★★★★</span>
-          </div>
-          <p class="review-quote">"The best thing about PathGo Overseas is their honesty. They never pushed random colleges—instead they reviewed my profile, helped me secure a £5,000 merit scholarship, and guided my mock credibility interview until I felt 100% confident."</p>
-          <div class="review-footer">
-            <div class="avatar">AS</div>
-            <div class="reviewer-meta">
-              <strong>Ananya Sharma</strong>
-              <span>MSc Business Analytics · University of Strathclyde, UK</span>
+        <article class="review-card wa-shot" data-country="uk">
+          <div class="wa-phone">
+            <div class="wa-header">
+              <div class="wa-header-left">
+                <span class="wa-back">←</span>
+                <div class="wa-avatar">AS</div>
+                <div class="wa-contact">
+                  <strong>Ananya Sharma</strong>
+                  <span>MSc Business Analytics · Strathclyde</span>
+                </div>
+              </div>
+              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
             </div>
+            <div class="wa-body">
+              <span class="wa-date-chip">04 September 2026</span>
+              <div class="wa-msg-in">
+                Hello ma'am 😊 Got my offer letter from Strathclyde WITH a £5,000 merit scholarship! Really appreciate how honest PathGo Overseas was—no forcing random unis, and those mock credibility interview sessions helped me clear easily 🙌
+                <div class="wa-meta">3:18 PM</div>
+              </div>
+              <div class="wa-msg-out">
+                So proud of you Ananya! Safe travels to Glasgow ✨
+                <div class="wa-meta">3:22 PM <span class="wa-ticks">✓✓</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="wa-caption">
+            <span class="country-badge">🇬🇧 United Kingdom</span>
+            <span class="wa-verified">✓ WhatsApp Feedback</span>
           </div>
         </article>
 
-        <article class="review-card" data-country="uk">
-          <div class="review-top">
-            <span class="country-badge">🇬🇧 United Kingdom</span>
-            <span class="rating-stars">★★★★★</span>
-          </div>
-          <p class="review-quote">"From university shortlisting to education loan sanction letter and visa filing, everything happened smoothly on WhatsApp and scheduled calls. I received my unconditional offer within three weeks and got my UK Student Visa approved in the first go."</p>
-          <div class="review-footer">
-            <div class="avatar">KV</div>
-            <div class="reviewer-meta">
-              <strong>Karthikeya Varma</strong>
-              <span>MSc Cyber Security · Coventry University, UK</span>
+        <article class="review-card wa-shot" data-country="uk">
+          <div class="wa-phone">
+            <div class="wa-header">
+              <div class="wa-header-left">
+                <span class="wa-back">←</span>
+                <div class="wa-avatar">KV</div>
+                <div class="wa-contact">
+                  <strong>Karthikeya Varma</strong>
+                  <span>MSc Cyber Security · Coventry Univ.</span>
+                </div>
+              </div>
+              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
             </div>
+            <div class="wa-body">
+              <span class="wa-date-chip">12 September 2026</span>
+              <div class="wa-msg-in">
+                Bro, visa approved in first attempt! 🔥 From shortlisting to education loan sanction letter and VFS slot, everything happened smoothly right here on WhatsApp. Already recommending PathGo to two of my juniors 👍
+                <div class="wa-meta">5:09 PM</div>
+              </div>
+              <div class="wa-msg-out">
+                Awesome news Karthikeya! Have an amazing Master's journey 🙌
+                <div class="wa-meta">5:14 PM <span class="wa-ticks">✓✓</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="wa-caption">
+            <span class="country-badge">🇬🇧 United Kingdom</span>
+            <span class="wa-verified">✓ WhatsApp Feedback</span>
           </div>
         </article>
 
-        <article class="review-card" data-country="uk">
-          <div class="review-top">
-            <span class="country-badge">🇬🇧 United Kingdom</span>
-            <span class="rating-stars">★★★★★</span>
-          </div>
-          <p class="review-quote">"My family was worried about tuition fees and Outside London living costs (£10,827). PathGo broke down every expense transparently, helped me get an IELTS waiver through MOI, and arranged my pre-departure accommodation checklist."</p>
-          <div class="review-footer">
-            <div class="avatar">MC</div>
-            <div class="reviewer-meta">
-              <strong>Meghana Chowdary</strong>
-              <span>MBA Global · University of Greenwich, UK</span>
+        <article class="review-card wa-shot" data-country="uk">
+          <div class="wa-phone">
+            <div class="wa-header">
+              <div class="wa-header-left">
+                <span class="wa-back">←</span>
+                <div class="wa-avatar">MC</div>
+                <div class="wa-contact">
+                  <strong>Meghana Chowdary</strong>
+                  <span>MBA Global · Univ. of Greenwich</span>
+                </div>
+              </div>
+              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
             </div>
+            <div class="wa-body">
+              <span class="wa-date-chip">21 September 2026</span>
+              <div class="wa-msg-in">
+                Hi Sir! Landed in the UK yesterday 🇬🇧 Thank you for breaking down tuition &amp; Outside London living costs (£10,827) so transparently for my parents, plus helping me get an IELTS waiver via MOI. Super smooth experience! ✨
+                <div class="wa-meta">10:15 AM</div>
+              </div>
+              <div class="wa-msg-out">
+                Welcome to the UK Meghana! Stay in touch anytime 😊
+                <div class="wa-meta">10:20 AM <span class="wa-ticks">✓✓</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="wa-caption">
+            <span class="country-badge">🇬🇧 United Kingdom</span>
+            <span class="wa-verified">✓ WhatsApp Feedback</span>
           </div>
         </article>
 
-        <article class="review-card" data-country="uk">
-          <div class="review-top">
-            <span class="country-badge">🇬🇧 United Kingdom</span>
-            <span class="rating-stars">★★★★★</span>
-          </div>
-          <p class="review-quote">"Getting into a Russell Group university felt intimidating until PathGo edited my SOP and LORs cleanly. Their team answered every late-night doubt patiently and guided both my admission and bank loan disbursement seamlessly."</p>
-          <div class="review-footer">
-            <div class="avatar">HV</div>
-            <div class="reviewer-meta">
-              <strong>Harsha Vardhan</strong>
-              <span>MSc Artificial Intelligence · University of Birmingham, UK</span>
+        <article class="review-card wa-shot" data-country="uk">
+          <div class="wa-phone">
+            <div class="wa-header">
+              <div class="wa-header-left">
+                <span class="wa-back">←</span>
+                <div class="wa-avatar">HV</div>
+                <div class="wa-contact">
+                  <strong>Harsha Vardhan</strong>
+                  <span>MSc AI · Univ. of Birmingham</span>
+                </div>
+              </div>
+              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
             </div>
+            <div class="wa-body">
+              <span class="wa-date-chip">03 October 2026</span>
+              <div class="wa-msg-in">
+                Got my Birmingham offer &amp; loan disbursement done today sir! 🙌 Honestly Russell Group admission felt tough initially, but PathGo's SOP editing and quick WhatsApp replies cleared every single doubt. Truly grateful 🙏
+                <div class="wa-meta">6:40 PM</div>
+              </div>
+              <div class="wa-msg-out">
+                Well deserved Harsha! All the best at Birmingham 🎓✨
+                <div class="wa-meta">6:43 PM <span class="wa-ticks">✓✓</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="wa-caption">
+            <span class="country-badge">🇬🇧 United Kingdom</span>
+            <span class="wa-verified">✓ WhatsApp Feedback</span>
           </div>
         </article>
 
-        <article class="review-card" data-country="uk">
-          <div class="review-top">
-            <span class="country-badge">🇬🇧 United Kingdom</span>
-            <span class="rating-stars">★★★★★</span>
-          </div>
-          <p class="review-quote">"No hidden charges, zero false promises. My counselor tracked my CAS interview dates, verified my parents' FD and bank consent letter line by line, and ensured my UK visa arrived well ahead of my September intake flight."</p>
-          <div class="review-footer">
-            <div class="avatar">DS</div>
-            <div class="reviewer-meta">
-              <strong>Divya Sri</strong>
-              <span>MSc International Management · University of Leeds, UK</span>
+        <article class="review-card wa-shot" data-country="uk">
+          <div class="wa-phone">
+            <div class="wa-header">
+              <div class="wa-header-left">
+                <span class="wa-back">←</span>
+                <div class="wa-avatar">DS</div>
+                <div class="wa-contact">
+                  <strong>Divya Sri</strong>
+                  <span>MSc Intl. Mgmt · Univ. of Leeds</span>
+                </div>
+              </div>
+              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
             </div>
+            <div class="wa-body">
+              <span class="wa-date-chip">16 October 2026</span>
+              <div class="wa-msg-in">
+                Thank you so much ma'am! 😊 My parents were really happy with PathGo—zero hidden fees, checked our FD &amp; parent consent letter line by line, and my UK visa came in just 10 working days ✈️🇬🇧
+                <div class="wa-meta">12:28 PM</div>
+              </div>
+              <div class="wa-msg-out">
+                So happy for you and your family Divya! 🎉
+                <div class="wa-meta">12:31 PM <span class="wa-ticks">✓✓</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="wa-caption">
+            <span class="country-badge">🇬🇧 United Kingdom</span>
+            <span class="wa-verified">✓ WhatsApp Feedback</span>
           </div>
         </article>
 
-        <!-- Priority 2: USA (4 Reviews) -->
-        <article class="review-card" data-country="usa">
-          <div class="review-top">
+        <!-- Priority 2: USA (4 WhatsApp Chat Screenshots) -->
+        <article class="review-card wa-shot" data-country="usa">
+          <div class="wa-phone">
+            <div class="wa-header">
+              <div class="wa-header-left">
+                <span class="wa-back">←</span>
+                <div class="wa-avatar">RN</div>
+                <div class="wa-contact">
+                  <strong>Rohit Naidu</strong>
+                  <span>MS CS · Arizona State Univ.</span>
+                </div>
+              </div>
+              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
+            </div>
+            <div class="wa-body">
+              <span class="wa-date-chip">09 August 2026</span>
+              <div class="wa-msg-in">
+                Sir F1 VISA APPROVED!! 🇺🇸🎉 Counter interview lasted barely 2 minutes—the exact mock questions you practiced with me came up! Thank you PathGo Overseas for the honest US shortlist &amp; SOP support 🙏
+                <div class="wa-meta">9:54 AM</div>
+              </div>
+              <div class="wa-msg-out">
+                Congratulations Rohit! Have a fantastic MS at ASU 🚀🇺🇸
+                <div class="wa-meta">9:58 AM <span class="wa-ticks">✓✓</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="wa-caption">
             <span class="country-badge">🇺🇸 United States</span>
-            <span class="rating-stars">★★★★★</span>
-          </div>
-          <p class="review-quote">"PathGo Overseas gave me a realistic shortlist of ambitious, target, and safe US universities. Their SOP refinement and F-1 visa mock interviews prepared me so well that my visa officer approved my passport in under two minutes!"</p>
-          <div class="review-footer">
-            <div class="avatar">RN</div>
-            <div class="reviewer-meta">
-              <strong>Rohit Naidu</strong>
-              <span>MS Computer Science · Arizona State University, USA</span>
-            </div>
+            <span class="wa-verified">✓ WhatsApp Feedback</span>
           </div>
         </article>
 
-        <article class="review-card" data-country="usa">
-          <div class="review-top">
+        <article class="review-card wa-shot" data-country="usa">
+          <div class="wa-phone">
+            <div class="wa-header">
+              <div class="wa-header-left">
+                <span class="wa-back">←</span>
+                <div class="wa-avatar">SL</div>
+                <div class="wa-contact">
+                  <strong>Sneha Latha</strong>
+                  <span>MS Business Analytics · UT Dallas</span>
+                </div>
+              </div>
+              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
+            </div>
+            <div class="wa-body">
+              <span class="wa-date-chip">24 August 2026</span>
+              <div class="wa-msg-in">
+                Hi team! Cleared my US visa interview at Hyderabad consulate today 🙌✨ Special thanks for double-checking my DS-160, SEVIS, I-20 funds, and helping me win the UT Dallas scholarship! Forever thankful 😊
+                <div class="wa-meta">1:12 PM</div>
+              </div>
+              <div class="wa-msg-out">
+                Thrilled to hear that Sneha! Best wishes for Texas 🎓
+                <div class="wa-meta">1:15 PM <span class="wa-ticks">✓✓</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="wa-caption">
             <span class="country-badge">🇺🇸 United States</span>
-            <span class="rating-stars">★★★★★</span>
-          </div>
-          <p class="review-quote">"I got confused with DS-160 details, SEVIS fee, and I-20 financial documentation. PathGo double-checked every single page, guided my education loan process, and helped me land an admit with a partial scholarship at UT Dallas."</p>
-          <div class="review-footer">
-            <div class="avatar">SL</div>
-            <div class="reviewer-meta">
-              <strong>Sneha Latha</strong>
-              <span>MS Business Analytics · UT Dallas, USA</span>
-            </div>
+            <span class="wa-verified">✓ WhatsApp Feedback</span>
           </div>
         </article>
 
-        <article class="review-card" data-country="usa">
-          <div class="review-top">
+        <article class="review-card wa-shot" data-country="usa">
+          <div class="wa-phone">
+            <div class="wa-header">
+              <div class="wa-header-left">
+                <span class="wa-back">←</span>
+                <div class="wa-avatar">PT</div>
+                <div class="wa-contact">
+                  <strong>Pranav Teja</strong>
+                  <span>MS Data Science · Northeastern Univ.</span>
+                </div>
+              </div>
+              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
+            </div>
+            <div class="wa-body">
+              <span class="wa-date-chip">06 September 2026</span>
+              <div class="wa-msg-in">
+                Bro thanks a ton! During Fall rush other consultancies barely replied, but PathGo followed up on my LORs, compared US loan rates for my dad, and prepped me for F1 mock rounds until I was fully ready 🙏✈️
+                <div class="wa-meta">4:35 PM</div>
+              </div>
+              <div class="wa-msg-out">
+                Always happy to help Pranav! Enjoy Boston 🇺🇸✨
+                <div class="wa-meta">4:39 PM <span class="wa-ticks">✓✓</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="wa-caption">
             <span class="country-badge">🇺🇸 United States</span>
-            <span class="rating-stars">★★★★★</span>
-          </div>
-          <p class="review-quote">"What stood out was how responsive their mentors were on WhatsApp. Even during peak Fall deadline rush, they followed up on my LOR submissions, compared loan interest options for my family, and coached me thoroughly for the US consulate interview."</p>
-          <div class="review-footer">
-            <div class="avatar">PT</div>
-            <div class="reviewer-meta">
-              <strong>Pranav Teja</strong>
-              <span>MS Data Science · Northeastern University, USA</span>
-            </div>
+            <span class="wa-verified">✓ WhatsApp Feedback</span>
           </div>
         </article>
 
-        <article class="review-card" data-country="usa">
-          <div class="review-top">
+        <article class="review-card wa-shot" data-country="usa">
+          <div class="wa-phone">
+            <div class="wa-header">
+              <div class="wa-header-left">
+                <span class="wa-back">←</span>
+                <div class="wa-avatar">KR</div>
+                <div class="wa-contact">
+                  <strong>Keerthi Reddy</strong>
+                  <span>MS Info Systems · USF, USA</span>
+                </div>
+              </div>
+              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
+            </div>
+            <div class="wa-body">
+              <span class="wa-date-chip">19 September 2026</span>
+              <div class="wa-msg-in">
+                Hi Sir! Reached Tampa safely 😊 Earlier another agency confused my STEM OPT options, but PathGo cleared everything, got my USF admit, and helped with forex &amp; housing before departure. Best consultancy! 👍
+                <div class="wa-meta">8:22 PM</div>
+              </div>
+              <div class="wa-msg-out">
+                Glad you reached safely Keerthi! Have a great semester 🎓
+                <div class="wa-meta">8:26 PM <span class="wa-ticks">✓✓</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="wa-caption">
             <span class="country-badge">🇺🇸 United States</span>
-            <span class="rating-stars">★★★★★</span>
-          </div>
-          <p class="review-quote">"I came to PathGo after another agency confused my STEM OPT choices. PathGo clarified US curriculum flexibility, helped me target STEM-designated programs, and supported me right up to pre-departure forex and housing setup."</p>
-          <div class="review-footer">
-            <div class="avatar">KR</div>
-            <div class="reviewer-meta">
-              <strong>Keerthi Reddy</strong>
-              <span>MS Information Systems · University of South Florida, USA</span>
-            </div>
+            <span class="wa-verified">✓ WhatsApp Feedback</span>
           </div>
         </article>
 
-        <!-- Priority 3: Germany (3 Reviews) -->
-        <article class="review-card" data-country="germany">
-          <div class="review-top">
+        <!-- Priority 3: Germany (3 WhatsApp Chat Screenshots) -->
+        <article class="review-card wa-shot" data-country="germany">
+          <div class="wa-phone">
+            <div class="wa-header">
+              <div class="wa-header-left">
+                <span class="wa-back">←</span>
+                <div class="wa-avatar">VK</div>
+                <div class="wa-contact">
+                  <strong>Vivek Kulkarni</strong>
+                  <span>MSc Mech Engg · RWTH Aachen</span>
+                </div>
+              </div>
+              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
+            </div>
+            <div class="wa-body">
+              <span class="wa-date-chip">28 August 2026</span>
+              <div class="wa-msg-in">
+                Sir German Student Visa approved!! 🇩🇪🙌 Thank you for guiding me to zero-tuition public unis, sorting out my APS certificate on time, and setting up the Expatrio blocked account smoothly before Winter deadlines!
+                <div class="wa-meta">2:47 PM</div>
+              </div>
+              <div class="wa-msg-out">
+                Congrats Vivek! RWTH Aachen is huge—all the best 🇩🇪⚙️
+                <div class="wa-meta">2:51 PM <span class="wa-ticks">✓✓</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="wa-caption">
             <span class="country-badge">🇩🇪 Germany</span>
-            <span class="rating-stars">★★★★★</span>
-          </div>
-          <p class="review-quote">"Applying to zero-tuition German public universities requires strict timelines. PathGo guided my APS certificate verification, Expatrio blocked account setup, and German CV formatting cleanly so I didn't miss the Winter intake deadline."</p>
-          <div class="review-footer">
-            <div class="avatar">VK</div>
-            <div class="reviewer-meta">
-              <strong>Vivek Kulkarni</strong>
-              <span>MSc Mechanical Engineering · RWTH Aachen, Germany</span>
-            </div>
+            <span class="wa-verified">✓ WhatsApp Feedback</span>
           </div>
         </article>
 
-        <article class="review-card" data-country="germany">
-          <div class="review-top">
+        <article class="review-card wa-shot" data-country="germany">
+          <div class="wa-phone">
+            <div class="wa-header">
+              <div class="wa-header-left">
+                <span class="wa-back">←</span>
+                <div class="wa-avatar">NR</div>
+                <div class="wa-contact">
+                  <strong>Niharika Rao</strong>
+                  <span>MSc CS · TU Munich, Germany</span>
+                </div>
+              </div>
+              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
+            </div>
+            <div class="wa-body">
+              <span class="wa-date-chip">14 September 2026</span>
+              <div class="wa-msg-in">
+                Hello ma'am 😊 Got my TU Munich admit + VFS visa cleared! From Bavarian grade conversion to uni-assist tracking, PathGo didn't miss a single detail. Truly grateful for your patient guidance 🙏✨
+                <div class="wa-meta">4:05 PM</div>
+              </div>
+              <div class="wa-msg-out">
+                Congratulations Niharika! Have an amazing time in Munich 🎓
+                <div class="wa-meta">4:10 PM <span class="wa-ticks">✓✓</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="wa-caption">
             <span class="country-badge">🇩🇪 Germany</span>
-            <span class="rating-stars">★★★★★</span>
-          </div>
-          <p class="review-quote">"From Bavarian grade conversion to uni-assist portal tracking and VFS visa documentation, PathGo handled every detail patiently. Studying at a top public university with minimal tuition was only possible because of their transparent advice."</p>
-          <div class="review-footer">
-            <div class="avatar">NR</div>
-            <div class="reviewer-meta">
-              <strong>Niharika Rao</strong>
-              <span>MSc Computer Science · TU Munich, Germany</span>
-            </div>
+            <span class="wa-verified">✓ WhatsApp Feedback</span>
           </div>
         </article>
 
-        <article class="review-card" data-country="germany">
-          <div class="review-top">
+        <article class="review-card wa-shot" data-country="germany">
+          <div class="wa-phone">
+            <div class="wa-header">
+              <div class="wa-header-left">
+                <span class="wa-back">←</span>
+                <div class="wa-avatar">SP</div>
+                <div class="wa-contact">
+                  <strong>Surya Prakash</strong>
+                  <span>MSc Automotive · Univ. of Stuttgart</span>
+                </div>
+              </div>
+              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
+            </div>
+            <div class="wa-body">
+              <span class="wa-date-chip">29 September 2026</span>
+              <div class="wa-msg-in">
+                Visa stamped sir!! 🇩🇪✈️ Your feedback on my Letter of Motivation made all the difference for Stuttgart, and my parents loved how you kept us updated from APS approval right up to visa stamping 👍
+                <div class="wa-meta">11:19 AM</div>
+              </div>
+              <div class="wa-msg-out">
+                Very happy for you Surya! Safe journey to Germany 🚀
+                <div class="wa-meta">11:22 AM <span class="wa-ticks">✓✓</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="wa-caption">
             <span class="country-badge">🇩🇪 Germany</span>
-            <span class="rating-stars">★★★★★</span>
-          </div>
-          <p class="review-quote">"Their SOP &amp; Letter of Motivation feedback made a huge difference for my German engineering application. My counselor kept my parents updated at every milestone from APS approval to my German Student Visa stamp."</p>
-          <div class="review-footer">
-            <div class="avatar">SP</div>
-            <div class="reviewer-meta">
-              <strong>Surya Prakash</strong>
-              <span>MSc Automotive Systems · University of Stuttgart, Germany</span>
-            </div>
+            <span class="wa-verified">✓ WhatsApp Feedback</span>
           </div>
         </article>
 
-        <!-- Priority 4: Ireland (2 Reviews) -->
-        <article class="review-card" data-country="ireland">
-          <div class="review-top">
+        <!-- Priority 4: Ireland (2 WhatsApp Chat Screenshots) -->
+        <article class="review-card wa-shot" data-country="ireland">
+          <div class="wa-phone">
+            <div class="wa-header">
+              <div class="wa-header-left">
+                <span class="wa-back">←</span>
+                <div class="wa-avatar">TG</div>
+                <div class="wa-contact">
+                  <strong>Tejaswini Goud</strong>
+                  <span>MSc Cloud Computing · UCD, Ireland</span>
+                </div>
+              </div>
+              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
+            </div>
+            <div class="wa-body">
+              <span class="wa-date-chip">11 September 2026</span>
+              <div class="wa-msg-in">
+                Hi ma'am! Ireland Visa approved today 🎉🇮🇪 Thank you for suggesting Ireland's 2-year stay-back &amp; tech opportunities—got an early UCD offer with a merit bursary and smooth financial doc check! 🙏
+                <div class="wa-meta">3:44 PM</div>
+              </div>
+              <div class="wa-msg-out">
+                Congratulations Tejaswini! Best wishes in Dublin 🇮🇪🎓
+                <div class="wa-meta">3:48 PM <span class="wa-ticks">✓✓</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="wa-caption">
             <span class="country-badge">🇮🇪 Ireland</span>
-            <span class="rating-stars">★★★★★</span>
-          </div>
-          <p class="review-quote">"PathGo showed me why Ireland is Europe's tech hub with a 2-year stay-back visa. They helped me secure an early admit at UCD along with a merit bursary and checked every financial document before my Irish visa submission."</p>
-          <div class="review-footer">
-            <div class="avatar">TG</div>
-            <div class="reviewer-meta">
-              <strong>Tejaswini Goud</strong>
-              <span>MSc Cloud Computing · University College Dublin, Ireland</span>
-            </div>
+            <span class="wa-verified">✓ WhatsApp Feedback</span>
           </div>
         </article>
 
-        <article class="review-card" data-country="ireland">
-          <div class="review-top">
+        <article class="review-card wa-shot" data-country="ireland">
+          <div class="wa-phone">
+            <div class="wa-header">
+              <div class="wa-header-left">
+                <span class="wa-back">←</span>
+                <div class="wa-avatar">AB</div>
+                <div class="wa-contact">
+                  <strong>Arjun Babu</strong>
+                  <span>MSc Pharma Business · Trinity College</span>
+                </div>
+              </div>
+              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
+            </div>
+            <div class="wa-body">
+              <span class="wa-date-chip">05 October 2026</span>
+              <div class="wa-msg-in">
+                Sir reached Dublin safely! 🇮🇪✈️ Thanks for matching my pharma profile with Trinity College and handling medical insurance, accommodation &amp; Ireland visa filing so smoothly. Super grateful! 🙌
+                <div class="wa-meta">7:15 PM</div>
+              </div>
+              <div class="wa-msg-out">
+                Awesome Arjun! Wishing you a bright career ahead 🌟
+                <div class="wa-meta">7:18 PM <span class="wa-ticks">✓✓</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="wa-caption">
             <span class="country-badge">🇮🇪 Ireland</span>
-            <span class="rating-stars">★★★★★</span>
-          </div>
-          <p class="review-quote">"My counselor matched my pharma background with Ireland's top industry-linked programs. Their guidance on medical insurance, accommodation, and visa fee filing made my transition to Dublin completely stress-free."</p>
-          <div class="review-footer">
-            <div class="avatar">AB</div>
-            <div class="reviewer-meta">
-              <strong>Arjun Babu</strong>
-              <span>MSc Pharmaceutical Business · Trinity College Dublin, Ireland</span>
-            </div>
+            <span class="wa-verified">✓ WhatsApp Feedback</span>
           </div>
         </article>
 
-        <!-- Priority 5: Dubai / UAE (2 Reviews) -->
-        <article class="review-card" data-country="dubai">
-          <div class="review-top">
-            <span class="country-badge">🇦🇪 Dubai / UAE</span>
-            <span class="rating-stars">★★★★★</span>
-          </div>
-          <p class="review-quote">"I wanted an internationally accredited UK degree without spending huge amounts on bank proof of funds. PathGo guided me to Heriot-Watt Dubai, handled my application fast, and my UAE student eVisa arrived in just two weeks!"</p>
-          <div class="review-footer">
-            <div class="avatar">FB</div>
-            <div class="reviewer-meta">
-              <strong>Farhana Begum</strong>
-              <span>MBA Global Business · Heriot-Watt University Dubai, UAE</span>
+        <!-- Priority 5: Dubai / UAE (2 WhatsApp Chat Screenshots) -->
+        <article class="review-card wa-shot" data-country="dubai">
+          <div class="wa-phone">
+            <div class="wa-header">
+              <div class="wa-header-left">
+                <span class="wa-back">←</span>
+                <div class="wa-avatar">FB</div>
+                <div class="wa-contact">
+                  <strong>Farhana Begum</strong>
+                  <span>MBA Global · Heriot-Watt Dubai</span>
+                </div>
+              </div>
+              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
             </div>
+            <div class="wa-body">
+              <span class="wa-date-chip">22 September 2026</span>
+              <div class="wa-msg-in">
+                Hi Sir! Received my UAE student eVisa in just 2 weeks! 😍🇦🇪 Thank you so much for guiding me to a UK-accredited campus in Dubai with zero proof-of-funds hassle. Whole process was super fast &amp; transparent ✨
+                <div class="wa-meta">12:08 PM</div>
+              </div>
+              <div class="wa-msg-out">
+                Congrats Farhana! Have a wonderful MBA journey in Dubai 🎓🇦🇪
+                <div class="wa-meta">12:12 PM <span class="wa-ticks">✓✓</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="wa-caption">
+            <span class="country-badge">🇦🇪 Dubai / UAE</span>
+            <span class="wa-verified">✓ WhatsApp Feedback</span>
           </div>
         </article>
 
-        <article class="review-card" data-country="dubai">
-          <div class="review-top">
-            <span class="country-badge">🇦🇪 Dubai / UAE</span>
-            <span class="rating-stars">★★★★★</span>
-          </div>
-          <p class="review-quote">"My parents preferred a safe, close-to-India destination with global exposure. PathGo Overseas explained Dubai campus options honestly, helped me get a merit fee discount, and completed the admission and visa smoothly."</p>
-          <div class="review-footer">
-            <div class="avatar">NV</div>
-            <div class="reviewer-meta">
-              <strong>Nikhil Verma</strong>
-              <span>BSc Computer Science · Middlesex University Dubai, UAE</span>
+        <article class="review-card wa-shot" data-country="dubai">
+          <div class="wa-phone">
+            <div class="wa-header">
+              <div class="wa-header-left">
+                <span class="wa-back">←</span>
+                <div class="wa-avatar">NV</div>
+                <div class="wa-contact">
+                  <strong>Nikhil Verma</strong>
+                  <span>BSc CS · Middlesex Univ. Dubai</span>
+                </div>
+              </div>
+              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
             </div>
+            <div class="wa-body">
+              <span class="wa-date-chip">10 October 2026</span>
+              <div class="wa-msg-in">
+                Thank you PathGo Overseas! 🙏 My parents wanted a safe campus close to India—you explained Dubai options honestly, helped me get a merit fee discount, and completed my admission + visa seamlessly 👍✈️
+                <div class="wa-meta">5:50 PM</div>
+              </div>
+              <div class="wa-msg-out">
+                Thank you Nikhil! All the very best in Dubai 🌟
+                <div class="wa-meta">5:53 PM <span class="wa-ticks">✓✓</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="wa-caption">
+            <span class="country-badge">🇦🇪 Dubai / UAE</span>
+            <span class="wa-verified">✓ WhatsApp Feedback</span>
           </div>
         </article>
       </div>

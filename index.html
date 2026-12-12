@@ -311,6 +311,33 @@
       border: 1px solid var(--surface-subtle-line);
     }
 
+    .dest-list li.is-clickable {
+      padding: 0;
+      border-color: var(--brand-line);
+      background: var(--brand-bg);
+    }
+
+    .dest-list li.is-clickable a {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 9px 12px;
+    }
+
+    .dest-list li.is-clickable:hover {
+      border-color: var(--brand);
+    }
+
+    .card-link {
+      cursor: pointer;
+    }
+
+    .card-link .tag {
+      color: var(--brand);
+    }
+
     .dest-list li small {
       color: var(--emerald-text);
       font-weight: 700;
@@ -592,7 +619,7 @@
           <span>2026 / 2027 Intakes</span>
         </div>
         <ul class="dest-list">
-          <li><span>🇬🇧 United Kingdom</span><small>1-Yr Masters • PSW</small></li>
+          <li class="is-clickable"><a href="uk.html"><span>🇬🇧 United Kingdom</span><small>1-Yr Masters • View Guide →</small></a></li>
           <li><span>🇺🇸 United States</span><small>STEM OPT • Top Labs</small></li>
           <li><span>🇨🇦 Canada</span><small>Co-op &amp; PR Pathways</small></li>
           <li><span>🇦🇺 Australia</span><small>High Post-Study Work</small></li>
@@ -671,12 +698,12 @@
         </div>
       </div>
       <div class="grid-cards">
-        <article class="card">
+        <a class="card card-link" href="uk.html">
           <div class="icon-box">🇬🇧</div>
           <h3>Study in the UK</h3>
-          <p>World-renowned 1-year Master's programs, Russell Group universities, and 2-year Graduate Route work visa.</p>
-          <span class="tag">Jan · May · Sep Intakes</span>
-        </article>
+          <p>World-renowned 1-year Master's programs, Russell Group universities, and Graduate Route post-study work visa.</p>
+          <span class="tag">Jan · May · Sep Intakes · View Full Guide →</span>
+        </a>
         <article class="card">
           <div class="icon-box">🇺🇸</div>
           <h3>Study in the USA</h3>

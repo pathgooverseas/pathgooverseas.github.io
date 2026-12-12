@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f9ff">
+  <title>Study in the UK — PathGo Overseas</title>
+  <meta name="description" content="Complete UK study abroad guide from PathGo Overseas: top universities, 1-year Master's & UG programs, intakes, eligibility, IELTS waiver, UKVI costs, Graduate Route PSW, and visas.">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f4f9ff;
+      --header-bg: rgba(244, 249, 255, 0.92);
+      --card: rgba(255, 255, 255, 0.96);
+      --card-grad: linear-gradient(160deg, #ffffff, #e8f4ff);
+      --cta-grad: linear-gradient(135deg, #ffffff, #e6f4ff);
+      --surface-subtle: rgba(0, 82, 204, 0.045);
+      --surface-subtle-line: rgba(0, 114, 255, 0.12);
+      --line: rgba(7, 42, 96, 0.12);
+      --text: #072047;
+      --text-soft: #0f356e;
+      --muted: #3b5984;
+      --brand: #0066e6;
+      --brand-deep: #072a60;
+      --brand-bg: rgba(0, 114, 255, 0.1);
+      --brand-line: rgba(0, 114, 255, 0.28);
+      --sky-bg: rgba(0, 168, 232, 0.1);
+      --sky-line: rgba(0, 168, 232, 0.28);
+      --sky-text: #0369a1;
+      --warn-bg: rgba(220, 38, 38, 0.06);
+      --warn-line: rgba(220, 38, 38, 0.2);
+      --warn-text: #991b1b;
+      --shadow-lg: 0 20px 50px rgba(7, 42, 96, 0.09), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+      --grid-line: rgba(0, 114, 255, 0.055);
+      --radius: 18px;
+      --max: 1140px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(880px 500px at 10% -5%, var(--brand-bg), transparent 60%),
+        radial-gradient(740px 440px at 90% 8%, var(--sky-bg), transparent 58%),
+        var(--bg);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    .grid-bg {
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(var(--grid-line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+      background-size: 46px 46px;
+      pointer-events: none;
+      z-index: -1;
+      mask-image: radial-gradient(circle at 50% 25%, #000 35%, transparent 90%);
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(var(--max), calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      background: var(--header-bg);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 11px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      min-width: 0;
+    }
+
+    .logo-frame {
+      width: 54px;
+      height: 38px;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #ffffff;
+      border: 1px solid var(--brand-line);
+      box-shadow: 0 6px 18px rgba(2, 132, 199, 0.18);
+      flex-shrink: 0;
+    }
+
+    .logo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transform: scale(1.16);
+      display: block;
+    }
+
+    .brand-text strong {
+      display: block;
+      font-size: 1.02rem;
+      line-height: 1.15;
+      white-space: nowrap;
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 0.66rem;
+      color: var(--brand);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      line-height: 1.1;
+      white-space: nowrap;
+      flex-shrink: 0;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.16s ease;
+    }
+
+    .btn:hover { transform: translateY(-1px); }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #0072ff, #00c6ff);
+      color: #ffffff;
+      box-shadow: 0 10px 24px rgba(0, 114, 255, 0.25);
+    }
+
+    .btn-ghost {
+      background: var(--surface-subtle);
+      border-color: var(--line);
+      color: var(--text);
+    }
+
+    .btn-whatsapp {
+      background: linear-gradient(135deg, #25d366, #16a34a);
+      color: #ffffff;
+      box-shadow: 0 12px 28px rgba(37, 211, 102, 0.26);
+      padding: 14px 22px;
+      font-size: 0.94rem;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 36px 0 28px;
+    }
+
+    .crumb {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--brand);
+      margin-bottom: 14px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--brand-bg);
+      border: 1px solid var(--brand-line);
+      color: var(--brand-deep);
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.85rem, 4vw, 2.9rem);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+    }
+
+    h1 .accent { color: var(--brand); }
+
+    .lead {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 1.02rem;
+      max-width: 720px;
+    }
+
+    .jump-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .jump-nav a {
+      padding: 7px 13px;
+      border-radius: 999px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      color: var(--text-soft);
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .jump-nav a:hover {
+      border-color: var(--brand);
+      color: var(--brand);
+    }
+
+    /* Overview facts */
+    .facts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+    }
+
+    .fact {
+      background: var(--card-grad);
+      border: 1px solid var(--brand-line);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .fact small {
+      display: block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--brand);
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .fact strong {
+      display: block;
+      font-size: 0.98rem;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    .fact span {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    section { padding: 34px 0; }
+
+    .eyebrow {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--brand);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    h2 {
+      margin: 0 0 8px;
+      font-size: clamp(1.38rem, 2.8vw, 1.95rem);
+      letter-spacing: -0.02em;
+    }
+
+    .sub {
+      color: var(--muted);
+      margin: 0 0 20px;
+      max-width: 680px;
+    }
+
+    .grid-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .card h3 {
+      margin: 0;
+      font-size: 1.03rem;
+      color: var(--text);
+    }
+
+    .card p, .card li {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.91rem;
+    }
+
+    .card ul {
+      margin: 4px 0 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 6px;
+    }
+
+    .tag {
+      margin-top: auto;
+      padding-top: 6px;
+      font-size: 0.78rem;
+      color: var(--sky-text);
+      font-weight: 700;
+    }
+
+    /* Table */
+    .table-wrap {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow-x: auto;
+      box-shadow: var(--shadow-lg);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 600px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--line);
+      font-size: 0.91rem;
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--brand-bg);
+      color: var(--brand-deep);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-weight: 800;
+    }
+
+    tr:last-child td { border-bottom: 0; }
+
+    /* Two-column splits */
+    .split-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .notice-box {
+      background: var(--sky-bg);
+      border: 1px solid var(--sky-line);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+
+    .warn-box {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-line);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+
+    .warn-box h3 { color: var(--warn-text); margin: 0 0 8px; font-size: 1.02rem; }
+    .notice-box h3 { color: var(--sky-text); margin: 0 0 8px; font-size: 1.02rem; }
+
+    /* University chips */
+    .uni-group {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px;
+      margin-bottom: 16px;
+    }
+
+    .uni-group h3 {
+      margin: 0 0 14px;
+      font-size: 1.05rem;
+    }
+
+    .uni-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+
+    .uni-chip {
+      padding: 7px 13px;
+      border-radius: 999px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--surface-subtle-line);
+      color: var(--text-soft);
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
+
+    .cta-box {
+      background: var(--cta-grad);
+      border: 1px solid var(--brand-line);
+      border-radius: 24px;
+      padding: 32px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+    }
+
+    .cta-content { flex: 1 1 340px; min-width: 0; }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 24px 0 34px;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    @media (max-width: 820px) {
+      .split-2 { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 540px) {
+      .nav { padding: 10px 0; gap: 8px; }
+      .logo-frame { width: 46px; height: 32px; border-radius: 8px; }
+      .brand-text strong { font-size: 0.92rem; }
+      .brand-text span { font-size: 0.58rem; letter-spacing: 0.03em; }
+      .btn { padding: 8px 12px; font-size: 0.78rem; }
+      .hero { padding: 20px 0 18px; }
+      section { padding: 24px 0; }
+      .cta-box { padding: 20px; }
+      .cta-content { flex-basis: 100%; }
+      .btn-whatsapp { width: 100%; padding: 13px 12px; font-size: 0.86rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="grid-bg"></div>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <div class="logo-frame"><img src="assets/logo.png" alt="PathGo Overseas Logo"></div>
+        <div class="brand-text">
+          <strong>PathGo Overseas</strong>
+          <span>Global Education Consultants</span>
+        </div>
+      </a>
+      <div class="nav-actions">
+        <a class="btn btn-ghost" href="index.html">← Home</a>
+        <a class="btn btn-primary" href="https://wa.me/917997274552?text=Hi%20PathGo%20Overseas!%20I%20want%20free%20counseling%20for%20Study%20in%20the%20UK." target="_blank" rel="noopener noreferrer">Free Counseling</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 1. Hero / Quick Overview -->
+    <section class="hero" id="overview">
+      <a class="crumb" href="index.html">← Back to PathGo Overseas Home</a>
+      <div class="pill">🇬🇧 Complete Destination Guide · United Kingdom</div>
+      <h1>Study in the <span class="accent">United Kingdom</span></h1>
+      <p class="lead">
+        England, Scotland, Wales, and Northern Ireland — globally ranked degrees, faster 1-year Master's programs, IELTS waiver options, and clear post-study work pathways.
+      </p>
+
+      <nav class="jump-nav" aria-label="UK Guide Sections">
+        <a href="#why-uk">Why UK</a>
+        <a href="#programs">Programs</a>
+        <a href="#intakes">Intakes</a>
+        <a href="#eligibility">Eligibility &amp; English</a>
+        <a href="#costs">Costs &amp; 28-Day Rule</a>
+        <a href="#psw">Post-Study Work</a>
+        <a href="#universities">Universities</a>
+      </nav>
+
+      <div class="facts-grid">
+        <div class="fact">
+          <small>Destination</small>
+          <strong>United Kingdom</strong>
+          <span>England, Scotland, Wales, Northern Ireland</span>
+        </div>
+        <div class="fact">
+          <small>Capital &amp; Student Cities</small>
+          <strong>London &amp; 10+ Hubs</strong>
+          <span>London, Manchester, Birmingham, Edinburgh, Glasgow, Leeds, Bristol, Sheffield, Cardiff, Newcastle, Belfast</span>
+        </div>
+        <div class="fact">
+          <small>Currency</small>
+          <strong>Pound Sterling (£ GBP)</strong>
+          <span>All tuition &amp; UKVI living proof calculated in GBP (£)</span>
+        </div>
+        <div class="fact">
+          <small>Universities</small>
+          <strong>~150+ UK Universities</strong>
+          <span>Includes the prestigious <strong>24 Russell Group</strong> research universities</span>
+        </div>
+        <div class="fact">
+          <small>Flight &amp; Time Difference</small>
+          <strong>~9 Hrs Direct from India</strong>
+          <span>+4.5 hrs in Summer (BST), +5.5 hrs in Winter (GMT)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Why Study in the UK -->
+    <section id="why-uk">
+      <div class="eyebrow">01 · Key Advantages</div>
+      <h2>Why Study in the UK?</h2>
+      <p class="sub">Faster graduation, strong academic reputation, and flexible entry routes for Indian students.</p>
+      <div class="grid-cards">
+        <article class="card">
+          <h3>🏆 World-Class Ranked Degrees</h3>
+          <p>Home to globally top-ranked Traditional ("Red Brick") &amp; industry-focused Modern universities (QS World Rankings 2026 Top 10 includes Imperial College London, Oxford, Cambridge, and UCL).</p>
+        </article>
+        <article class="card">
+          <h3>⏱️ Shorter Duration = Lower Cost</h3>
+          <p>1-year Master's &amp; 3-year Bachelor's degrees help you graduate and enter the job market faster than other countries.</p>
+        </article>
+        <article class="card">
+          <h3>💼 Work While You Study</h3>
+          <p>Up to <strong>20 hours/week</strong> part-time during term time and <strong>full-time (40 hours/week)</strong> during holidays for UG &amp; PG degree students.</p>
+        </article>
+        <article class="card">
+          <h3>🛠️ Paid Placement / Sandwich Options</h3>
+          <p>Many Bachelor's &amp; Master's programs offer an integrated 1-year paid industry internship/placement.</p>
+        </article>
+        <article class="card">
+          <h3>✅ IELTS Waiver Available</h3>
+          <p>Admissions possible without IELTS at many universities via <strong>12th Standard English (65%–70%+)</strong> or <strong>Medium of Instruction (MOI)</strong> for Master's.</p>
+        </article>
+        <article class="card">
+          <h3>💬 Interactive Learning &amp; Grants</h3>
+          <p>Emphasis on small-group seminars, coursework, presentations, and practical research rather than rote memorization — plus merit-based scholarships &amp; bursaries across UG &amp; PG.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Program Types & Duration -->
+    <section id="programs">
+      <div class="eyebrow">02 · Degree Pathways</div>
+      <h2>Program Types &amp; Duration</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Program Level</th>
+              <th>Duration</th>
+              <th>Key Highlight</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Bachelor's (UG)</strong></td>
+              <td>3 Years <em>(4 yrs in Scotland)</em></td>
+              <td>Broad foundational degree (2-Year Accelerated &amp; 4-Year Sandwich w/ Placement options available)</td>
+            </tr>
+            <tr>
+              <td><strong>Master's (PG)</strong></td>
+              <td>1 Year <em>(12–18 Months)</em></td>
+              <td>Fast-track specialization (2-Year option with internship/placement available)</td>
+            </tr>
+            <tr>
+              <td><strong>Integrated Master's</strong></td>
+              <td>4 Years <em>(5 yrs w/ Sandwich or Scotland)</em></td>
+              <td>Combined UG + PG degree</td>
+            </tr>
+            <tr>
+              <td><strong>Pathway Courses</strong></td>
+              <td>Foundation (1 yr) / IY1 (1 yr) / Pre-Masters (10–12 wks)</td>
+              <td>Bridging options for students needing lower entry requirements or stream change</td>
+            </tr>
+            <tr>
+              <td><strong>MBA Options</strong></td>
+              <td>1–2 Years</td>
+              <td>Fresher's MBA (no experience), Experienced MBA (2–5 yrs), &amp; Mature Entry MBA (7+ yrs managerial exp.)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 4. Major Intakes & Timeline -->
+    <section id="intakes">
+      <div class="eyebrow">03 · Admission Calendar</div>
+      <h2>Major Intakes &amp; Timeline</h2>
+      <div class="grid-cards">
+        <article class="card">
+          <h3>🍂 September / October (Fall Intake)</h3>
+          <p>Primary intake with maximum courses &amp; scholarships.</p>
+          <span class="tag">Applications: Jan–April · CAS: April onwards</span>
+        </article>
+        <article class="card">
+          <h3>❄️ January / February (Spring Intake)</h3>
+          <p>Second major intake across top UK universities.</p>
+          <span class="tag">Applications: July–October · CAS: October onwards</span>
+        </article>
+        <article class="card">
+          <h3>☀️ Mid Intake (Apr / May / Jun / Jul)</h3>
+          <p>Available at select universities for flexible start dates.</p>
+          <span class="tag">Select Universities</span>
+        </article>
+        <article class="card">
+          <h3>🎓 UG Applications (UCAS 2026)</h3>
+          <p>Common undergraduate portal fee: <strong>£28.95</strong>.</p>
+          <span class="tag">Main Deadlines: 14th January &amp; 30th June</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. Eligibility & English Language Requirements -->
+    <section id="eligibility">
+      <div class="eyebrow">04 · Entry Criteria</div>
+      <h2>Eligibility &amp; English Language Requirements</h2>
+      <div class="grid-cards">
+        <article class="card">
+          <h3>Bachelor's Entry (12th Standard)</h3>
+          <ul>
+            <li><strong>Top-Ranked Universities:</strong> 70%+</li>
+            <li><strong>Mid-Ranked Universities:</strong> 60%–70%</li>
+            <li><strong>Accessible Universities:</strong> 55%–60%</li>
+            <li><strong>Foundation / IY1:</strong> Foundation from 40%–50%; IY1 Diploma from 50%–55%</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Master's Entry (Bachelor's Degree)</h3>
+          <ul>
+            <li><strong>Top-Ranked Universities:</strong> 60%+</li>
+            <li><strong>Mid-Ranked Universities:</strong> 55%–60%</li>
+            <li><strong>Accessible Universities:</strong> 50%–55%</li>
+            <li><strong>Pre-Masters:</strong> From 50%+</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>English Proficiency (CEFR B2)</h3>
+          <ul>
+            <li><strong>IELTS:</strong> 5.5 – 6.5 overall <em>(minimum 5.5 in each band)</em></li>
+            <li><strong>PTE:</strong> 51 – 66 &nbsp;|&nbsp; <strong>TOEFL:</strong> 92</li>
+            <li><strong>Note:</strong> UKVI IELTS / UKVI PTE (SELT) is required for Foundation / Pre-Sessional courses; IELTS waiver / MOI accepted by select universities for degree programs.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. Cost of Studying & Living Expenses -->
+    <section id="costs">
+      <div class="eyebrow">05 · Financial Budget &amp; Proof</div>
+      <h2>Cost of Studying, Living Expenses &amp; 28-Day Rule</h2>
+
+      <div class="table-wrap" style="margin-bottom:18px;">
+        <table>
+          <thead>
+            <tr>
+              <th>Expense Category</th>
+              <th>Estimated Amount (£ GBP)</th>
+              <th>Details</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Average Tuition Fees</strong></td>
+              <td><strong>~£17,000 / year</strong></td>
+              <td>Varies by university &amp; course</td>
+            </tr>
+            <tr>
+              <td><strong>UKVI Living — Inside London (9 Months)</strong></td>
+              <td><strong>£13,761</strong></td>
+              <td>£1,529/month × 9 <em>(effective Nov 11, 2025)</em></td>
+            </tr>
+            <tr>
+              <td><strong>UKVI Living — Outside London (9 Months)</strong></td>
+              <td><strong>£10,539</strong></td>
+              <td>£1,171/month × 9 <em>(effective Nov 11, 2025)</em></td>
+            </tr>
+            <tr>
+              <td><strong>Student Visa Fee</strong></td>
+              <td><strong>£558</strong></td>
+              <td>UKVI student visa application charge</td>
+            </tr>
+            <tr>
+              <td><strong>Immigration Health Surcharge (IHS)</strong></td>
+              <td><strong>£1,164</strong></td>
+              <td>£776/year + £388</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="split-2">
+        <div class="notice-box">
+          <h3>✓ Accepted Financial Proof (28-Day Rule)</h3>
+          <p style="font-size:0.9rem;color:var(--text-soft);margin:0;">
+            Funds must be held for at least <strong>28 consecutive days</strong> in an <strong>Education Loan</strong> (unconditional sanction letter from RBI-regulated nationalized/private banks), <strong>Savings Account</strong>, or <strong>Fixed Deposits</strong> in the student's or parents' names only <em>(with Parent Consent Letter &amp; Birth Certificate; TB test required from an approved panel physician)</em>.
+          </p>
+        </div>
+        <div class="warn-box">
+          <h3>✕ Not Accepted as Financial Proof</h3>
+          <p style="font-size:0.9rem;color:var(--warn-text);margin:0;">
+            Post Office accounts, RD/PPF, cooperative or non-RBI banks, shares/bonds, gold/crop/mortgage loans, overdrafts, or lien-marked FDs.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Post-Study Work Visa (Graduate Route) & Dependent Rules -->
+    <section id="psw">
+      <div class="eyebrow">06 · Stay-Back &amp; Visas</div>
+      <h2>Post-Study Work Visa (Graduate Route) &amp; Dependent Rules</h2>
+      <div class="grid-cards">
+        <article class="card">
+          <h3>🕒 Graduate Route Duration</h3>
+          <ul>
+            <li><strong>Current Rule:</strong> Up to <strong>2 Years</strong> stay-back after completing Bachelor's/Master's (<strong>3 Years</strong> for PhD/Doctorate).</li>
+            <li><strong>Upcoming Rule (Applications on/after Jan 1, 2027):</strong> Reduced to <strong>18 Months</strong> for Bachelor's/Master's graduates (<em>PhD remains <strong>3 Years</strong></em>).</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>💳 Graduate Route Fees (from 8 Apr 2026)</h3>
+          <ul>
+            <li><strong>Application Fee:</strong> £937</li>
+            <li><strong>Immigration Health Surcharge (IHS):</strong> £1,035/year</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>👨‍👩‍👧 Dependent Visa Update</h3>
+          <p>From <strong>Jan 2024 onwards</strong>, spouses/dependents are permitted only for <strong>research-based Master's / PhD / Doctorate</strong> or government-sponsored courses (not taught Master's).</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 8. Top Represented Universities Highlight -->
+    <section id="universities">
+      <div class="eyebrow">07 · University Network</div>
+      <h2>Top Represented UK Universities</h2>
+
+      <div class="uni-group">
+        <h3>Russell Group Universities (Examples)</h3>
+        <div class="uni-chips">
+          <span class="uni-chip">University of Bristol</span>
+          <span class="uni-chip">University of Birmingham</span>
+          <span class="uni-chip">University of Glasgow</span>
+          <span class="uni-chip">University of Leeds</span>
+          <span class="uni-chip">University of Sheffield</span>
+          <span class="uni-chip">University of Southampton</span>
+          <span class="uni-chip">Durham University</span>
+          <span class="uni-chip">University of Nottingham</span>
+          <span class="uni-chip">Newcastle University</span>
+          <span class="uni-chip">University of Liverpool</span>
+          <span class="uni-chip">University of Exeter</span>
+          <span class="uni-chip">University of York</span>
+          <span class="uni-chip">Cardiff University</span>
+          <span class="uni-chip">Queen Mary University of London</span>
+          <span class="uni-chip">Queen's University Belfast</span>
+        </div>
+      </div>
+
+      <div class="uni-group">
+        <h3>Popular Student-Friendly Choices (124+ Universities &amp; Pathway Groups)</h3>
+        <div class="uni-chips">
+          <span class="uni-chip">Coventry University</span>
+          <span class="uni-chip">University of Greenwich</span>
+          <span class="uni-chip">University of Hertfordshire</span>
+          <span class="uni-chip">Aston University</span>
+          <span class="uni-chip">Brunel University London</span>
+          <span class="uni-chip">Anglia Ruskin University</span>
+          <span class="uni-chip">De Montfort University</span>
+          <span class="uni-chip">Middlesex University</span>
+          <span class="uni-chip">Northumbria University</span>
+          <span class="uni-chip">University of East London</span>
+          <span class="uni-chip">Swansea University</span>
+          <span class="uni-chip">University of Strathclyde</span>
+          <span class="uni-chip">University of Surrey</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- WhatsApp CTA -->
+    <section>
+      <div class="cta-box">
+        <div class="cta-content">
+          <div class="eyebrow">Ready to Apply to the UK?</div>
+          <h2>Get Free UK Admissions Counseling</h2>
+          <p class="sub" style="margin-bottom:0;">
+            Message PathGo Overseas directly on WhatsApp (<strong>+91 79972 74552</strong>) for university shortlisting, IELTS waiver checks, education loans, and UK Student Visa guidance.
+          </p>
+        </div>
+        <a class="btn btn-whatsapp" href="https://wa.me/917997274552?text=Hi%20PathGo%20Overseas!%20I%20want%20free%20counseling%20for%20Study%20in%20the%20UK." target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.12c-.25.7-1.44 1.33-2 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.38.79-.38h.57c.18 0 .43-.07.67.51.25.6.85 2.07.92 2.22.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.17-.32.39-.45.52-.15.15-.31.31-.13.61.18.3.79 1.31 1.7 2.12 1.17 1.04 2.16 1.37 2.46 1.52.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.34.08.12.08.7-.17 1.4z"/></svg>
+          Chat on WhatsApp · +91 79972 74552
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="brand">
+        <div class="logo-frame"><img src="assets/logo.png" alt="PathGo Overseas Logo"></div>
+        <span><strong>PathGo Overseas</strong> · Study in the UK Guide</span>
+      </div>
+      <a href="https://wa.me/917997274552" target="_blank" rel="noopener noreferrer">WhatsApp: +91 79972 74552 · Back to Home</a>
+    </div>
+  </footer>
+</body>
+</html>

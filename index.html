@@ -3,65 +3,74 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4f9ff">
+  <meta name="theme-color" content="#072047">
   <title>PathGo Overseas — Global Education &amp; Study Abroad Consultancy</title>
-  <meta name="description" content="PathGo Overseas helps students study abroad in the UK, USA, Canada, Australia, Germany, and Ireland with university shortlisting, SOP guidance, scholarships, education loans, and visa filing.">
+  <meta name="description" content="PathGo Overseas helps students study abroad in the UK, USA, Germany, Ireland, Dubai/UAE, Canada, Singapore, Switzerland, Italy, and France with transparent university shortlisting, scholarships, education loans, and visa guidance.">
   <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
       color-scheme: light;
-      --bg: #f4f9ff;
-      --header-bg: rgba(244, 249, 255, 0.9);
-      --card: rgba(255, 255, 255, 0.96);
-      --card-grad: linear-gradient(160deg, #ffffff, #e8f4ff);
-      --cta-grad: linear-gradient(135deg, #ffffff, #e6f4ff);
-      --surface-subtle: rgba(0, 82, 204, 0.045);
-      --surface-subtle-line: rgba(0, 114, 255, 0.12);
-      --line: rgba(7, 42, 96, 0.12);
+      --bg: #f3f8ff;
+      --bg-alt: #eaf3ff;
+      --header-bg: rgba(255, 255, 255, 0.88);
+      --card: #ffffff;
+      --card-grad: linear-gradient(155deg, #ffffff 0%, #eef6ff 100%);
+      --navy-grad: linear-gradient(135deg, #061b3d 0%, #0b3575 55%, #0066e6 100%);
+      --surface-subtle: rgba(0, 102, 230, 0.05);
+      --surface-subtle-line: rgba(0, 102, 230, 0.14);
+      --line: rgba(7, 32, 71, 0.1);
       --text: #072047;
-      --text-soft: #0f356e;
-      --muted: #3b5984;
+      --text-soft: #103875;
+      --muted: #47638c;
       --brand: #0066e6;
-      --brand-deep: #072a60;
-      --brand-bg: rgba(0, 114, 255, 0.1);
-      --brand-line: rgba(0, 114, 255, 0.28);
-      --emerald-bg: rgba(0, 168, 232, 0.1);
-      --emerald-line: rgba(0, 168, 232, 0.28);
-      --emerald-text: #0369a1;
-      --pill-bg: rgba(0, 114, 255, 0.1);
-      --pill-line: rgba(0, 114, 255, 0.28);
-      --pill-text: #073980;
-      --shadow-lg: 0 20px 50px rgba(7, 42, 96, 0.09), inset 0 1px 0 rgba(255, 255, 255, 0.9);
-      --shadow-card: 0 14px 30px rgba(7, 42, 96, 0.08);
-      --grid-line: rgba(0, 114, 255, 0.055);
-      --radius: 18px;
-      --max: 1140px;
+      --brand-bright: #0ea5e9;
+      --brand-deep: #061b3d;
+      --brand-bg: rgba(0, 102, 230, 0.09);
+      --brand-line: rgba(0, 102, 230, 0.25);
+      --emerald-bg: rgba(16, 185, 129, 0.1);
+      --emerald-line: rgba(16, 185, 129, 0.28);
+      --emerald-text: #047857;
+      --gold: #f59e0b;
+      --gold-bg: rgba(245, 158, 11, 0.12);
+      --gold-line: rgba(245, 158, 11, 0.3);
+      --shadow-lg: 0 24px 60px rgba(6, 27, 61, 0.12);
+      --shadow-card: 0 14px 34px rgba(6, 27, 61, 0.08);
+      --shadow-hover: 0 20px 42px rgba(0, 102, 230, 0.14);
+      --radius: 20px;
+      --max: 1160px;
     }
 
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
       margin: 0;
-      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
       color: var(--text);
       background:
-        radial-gradient(880px 500px at 10% -5%, var(--brand-bg), transparent 60%),
-        radial-gradient(740px 440px at 90% 8%, var(--emerald-bg), transparent 58%),
+        radial-gradient(960px 540px at 8% -4%, rgba(0, 102, 230, 0.11), transparent 62%),
+        radial-gradient(780px 460px at 94% 10%, rgba(14, 165, 233, 0.12), transparent 60%),
         var(--bg);
-      line-height: 1.6;
+      line-height: 1.65;
       overflow-x: hidden;
+    }
+
+    h1, h2, h3, strong.heading-font {
+      font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif;
     }
 
     .grid-bg {
       position: fixed;
       inset: 0;
       background-image:
-        linear-gradient(var(--grid-line) 1px, transparent 1px),
-        linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
-      background-size: 46px 46px;
+        linear-gradient(rgba(0, 102, 230, 0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 102, 230, 0.045) 1px, transparent 1px);
+      background-size: 48px 48px;
       pointer-events: none;
       z-index: -1;
-      mask-image: radial-gradient(circle at 50% 25%, #000 35%, transparent 90%);
+      mask-image: radial-gradient(circle at 50% 25%, #000 35%, transparent 92%);
     }
 
     a { color: inherit; text-decoration: none; }
@@ -71,20 +80,23 @@
       margin: 0 auto;
     }
 
+    /* Header */
     header {
       position: sticky;
       top: 0;
-      z-index: 50;
-      backdrop-filter: blur(14px);
+      z-index: 60;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
       background: var(--header-bg);
       border-bottom: 1px solid var(--line);
+      box-shadow: 0 4px 20px rgba(6, 27, 61, 0.04);
     }
 
     .nav {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
+      gap: 16px;
       padding: 12px 0;
     }
 
@@ -98,13 +110,13 @@
     }
 
     .logo-frame {
-      width: 58px;
+      width: 56px;
       height: 40px;
-      border-radius: 10px;
+      border-radius: 11px;
       overflow: hidden;
       background: #ffffff;
       border: 1px solid var(--brand-line);
-      box-shadow: 0 6px 18px rgba(2, 132, 199, 0.18);
+      box-shadow: 0 6px 18px rgba(0, 102, 230, 0.16);
       flex-shrink: 0;
     }
 
@@ -119,9 +131,10 @@
 
     .brand-text strong {
       display: block;
-      font-size: 1.06rem;
+      font-size: 1.08rem;
       line-height: 1.15;
       white-space: nowrap;
+      color: var(--brand-deep);
     }
 
     .brand-text span {
@@ -129,7 +142,7 @@
       font-size: 0.68rem;
       color: var(--brand);
       font-weight: 700;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.09em;
       text-transform: uppercase;
       white-space: nowrap;
     }
@@ -137,19 +150,39 @@
     nav.links {
       display: flex;
       align-items: center;
-      gap: 24px;
-      font-size: 0.92rem;
+      gap: 22px;
+      font-size: 0.91rem;
+      font-weight: 600;
       color: var(--muted);
     }
 
-    nav.links a:hover { color: var(--text); }
+    nav.links a {
+      position: relative;
+      padding: 4px 0;
+      transition: color 0.18s ease;
+    }
+
+    nav.links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      border-radius: 2px;
+      background: linear-gradient(90deg, var(--brand), var(--brand-bright));
+      transition: width 0.2s ease;
+    }
+
+    nav.links a:hover { color: var(--brand-deep); }
+    nav.links a:hover::after { width: 100%; }
 
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      padding: 11px 20px;
+      padding: 12px 22px;
       border-radius: 999px;
       font-weight: 700;
       font-size: 0.92rem;
@@ -158,36 +191,37 @@
       flex-shrink: 0;
       border: 1px solid transparent;
       cursor: pointer;
-      transition: transform 0.16s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      transition: transform 0.18s ease, box-shadow 0.2s ease, border-color 0.2s ease, background 0.2s ease;
     }
 
-    .btn:hover { transform: translateY(-1px); }
+    .btn:hover { transform: translateY(-2px); }
 
     .btn-primary {
-      background: linear-gradient(135deg, #0072ff, #00c6ff);
+      background: linear-gradient(135deg, #0066e6, #0ea5e9);
       color: #ffffff;
-      box-shadow: 0 10px 26px rgba(0, 114, 255, 0.28);
+      box-shadow: 0 10px 26px rgba(0, 102, 230, 0.28);
     }
 
     .btn-gold {
-      background: linear-gradient(135deg, #072a60, #0072ff 60%, #00b4ff);
+      background: var(--navy-grad);
       color: #ffffff;
-      box-shadow: 0 10px 28px rgba(0, 114, 255, 0.32);
+      box-shadow: 0 12px 30px rgba(6, 27, 61, 0.26);
     }
 
     .btn-ghost {
-      background: var(--surface-subtle);
+      background: #ffffff;
       border-color: var(--line);
       color: var(--text);
+      box-shadow: 0 6px 16px rgba(6, 27, 61, 0.05);
     }
 
-    .btn-ghost:hover { border-color: var(--brand-line); }
+    .btn-ghost:hover { border-color: var(--brand); color: var(--brand); }
 
     /* Hero */
     .hero {
-      padding: 54px 0 46px;
+      padding: 54px 0 48px;
       display: grid;
-      grid-template-columns: 1.12fr 0.88fr;
+      grid-template-columns: 1.14fr 0.86fr;
       gap: 38px;
       align-items: center;
     }
@@ -196,29 +230,44 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 6px 14px;
+      padding: 7px 14px;
       border-radius: 999px;
-      background: var(--pill-bg);
-      border: 1px solid var(--pill-line);
-      color: var(--pill-text);
+      background: #ffffff;
+      border: 1px solid var(--brand-line);
+      color: var(--text-soft);
       font-size: 0.8rem;
       font-weight: 700;
-      letter-spacing: 0.03em;
+      letter-spacing: 0.02em;
       margin-bottom: 16px;
+      box-shadow: 0 6px 18px rgba(0, 102, 230, 0.08);
+    }
+
+    .pill-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #10b981;
+      box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.2);
     }
 
     .hero h1 {
-      margin: 0 0 14px;
-      font-size: clamp(2rem, 4.2vw, 3.25rem);
-      line-height: 1.13;
+      margin: 0 0 16px;
+      font-size: clamp(2.1rem, 4.3vw, 3.35rem);
+      line-height: 1.12;
       letter-spacing: -0.03em;
+      color: var(--brand-deep);
     }
 
-    .hero h1 .accent { color: var(--brand); }
+    .hero h1 .accent {
+      background: linear-gradient(135deg, #0066e6, #0ea5e9);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
 
     .hero p.lead {
       margin: 0 0 26px;
-      font-size: clamp(0.98rem, 1.45vw, 1.14rem);
+      font-size: clamp(1rem, 1.45vw, 1.13rem);
       color: var(--muted);
       max-width: 560px;
     }
@@ -234,20 +283,21 @@
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 12px;
-      max-width: 540px;
+      max-width: 560px;
     }
 
     .metric {
-      background: var(--card);
+      background: #ffffff;
       border: 1px solid var(--line);
-      border-radius: 14px;
-      padding: 12px 14px;
+      border-radius: 16px;
+      padding: 14px 15px;
+      box-shadow: 0 8px 20px rgba(6, 27, 61, 0.04);
     }
 
     .metric strong {
       display: block;
-      font-size: 1rem;
-      color: var(--text);
+      font-size: 1.02rem;
+      color: var(--brand-deep);
     }
 
     .metric span {
@@ -259,9 +309,21 @@
     .showcase-card {
       background: var(--card-grad);
       border: 1px solid var(--brand-line);
-      border-radius: 24px;
+      border-radius: 26px;
       padding: 24px;
       box-shadow: var(--shadow-lg);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .showcase-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #072a60, #0066e6, #0ea5e9);
     }
 
     .showcase-head {
@@ -273,8 +335,9 @@
     }
 
     .showcase-head strong {
-      font-size: 1.04rem;
+      font-size: 1.06rem;
       letter-spacing: -0.01em;
+      color: var(--brand-deep);
     }
 
     .showcase-head span {
@@ -284,9 +347,9 @@
       white-space: nowrap;
       flex-shrink: 0;
       color: var(--brand);
-      padding: 5px 10px;
+      padding: 6px 11px;
       border-radius: 999px;
-      background: var(--brand-bg);
+      background: #ffffff;
       border: 1px solid var(--brand-line);
     }
 
@@ -299,23 +362,12 @@
       gap: 9px;
     }
 
-    .dest-list li {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      font-size: 0.88rem;
-      color: var(--text-soft);
-      padding: 9px 11px;
-      border-radius: 11px;
-      background: var(--surface-subtle);
-      border: 1px solid var(--surface-subtle-line);
-    }
-
     .dest-list li.is-clickable {
       padding: 0;
-      border-color: var(--brand-line);
-      background: var(--brand-bg);
+      border-radius: 12px;
+      border: 1px solid var(--surface-subtle-line);
+      background: #ffffff;
+      transition: transform 0.16s ease, border-color 0.18s ease, box-shadow 0.18s ease;
     }
 
     .dest-list li.is-clickable a {
@@ -324,29 +376,26 @@
       align-items: center;
       justify-content: space-between;
       gap: 8px;
-      padding: 9px 11px;
+      padding: 10px 12px;
+      font-size: 0.87rem;
+      font-weight: 600;
+      color: var(--text-soft);
     }
 
     .dest-list li.is-clickable:hover {
+      transform: translateY(-2px);
       border-color: var(--brand);
-    }
-
-    .card-link {
-      cursor: pointer;
-    }
-
-    .card-link .tag {
-      color: var(--brand);
+      box-shadow: 0 8px 18px rgba(0, 102, 230, 0.1);
     }
 
     .dest-list li small {
-      color: var(--emerald-text);
+      color: var(--brand);
       font-weight: 700;
-      font-size: 0.76rem;
+      font-size: 0.75rem;
       white-space: nowrap;
     }
 
-    section { padding: 52px 0; }
+    section { padding: 56px 0; }
 
     .section-head {
       display: flex;
@@ -354,7 +403,7 @@
       align-items: flex-end;
       justify-content: space-between;
       gap: 16px;
-      margin-bottom: 26px;
+      margin-bottom: 28px;
     }
 
     .eyebrow {
@@ -362,22 +411,96 @@
       text-transform: uppercase;
       letter-spacing: 0.14em;
       color: var(--brand);
-      font-weight: 700;
+      font-weight: 800;
       margin-bottom: 6px;
     }
 
     h2 {
       margin: 0;
-      font-size: clamp(1.5rem, 3vw, 2.15rem);
+      font-size: clamp(1.55rem, 3vw, 2.2rem);
       letter-spacing: -0.02em;
+      color: var(--brand-deep);
     }
 
     .sub {
       color: var(--muted);
-      margin: 6px 0 0;
-      max-width: 580px;
+      margin: 8px 0 0;
+      max-width: 600px;
     }
 
+    /* About Section */
+    .about-wrap {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 34px;
+      box-shadow: var(--shadow-card);
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .about-copy p {
+      color: var(--muted);
+      margin: 14px 0 18px;
+      font-size: 0.96rem;
+    }
+
+    .about-highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .about-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      background: var(--emerald-bg);
+      border: 1px solid var(--emerald-line);
+      color: var(--emerald-text);
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .about-stat-card {
+      background: var(--card-grad);
+      border: 1px solid var(--surface-subtle-line);
+      border-radius: 18px;
+      padding: 18px;
+    }
+
+    .about-stat-card .stat-icon {
+      font-size: 1.35rem;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .about-stat-card strong {
+      display: block;
+      font-size: 1.02rem;
+      color: var(--brand-deep);
+      margin-bottom: 4px;
+    }
+
+    .about-stat-card span {
+      font-size: 0.84rem;
+      color: var(--muted);
+      display: block;
+      line-height: 1.45;
+    }
+
+    /* Filter Pills */
     .filters {
       display: flex;
       flex-wrap: wrap;
@@ -387,10 +510,10 @@
     .filter-btn {
       padding: 8px 15px;
       border-radius: 999px;
-      background: var(--surface-subtle);
+      background: #ffffff;
       border: 1px solid var(--line);
       color: var(--muted);
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       font-weight: 600;
       cursor: pointer;
       transition: all 0.16s ease;
@@ -398,14 +521,15 @@
 
     .filter-btn.active,
     .filter-btn:hover {
-      background: var(--brand-bg);
-      border-color: var(--brand-line);
-      color: var(--text);
+      background: var(--navy-grad);
+      border-color: transparent;
+      color: #ffffff;
+      box-shadow: 0 8px 18px rgba(0, 102, 230, 0.22);
     }
 
     .grid-cards {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
       gap: 18px;
     }
 
@@ -413,43 +537,48 @@
       background: var(--card);
       border: 1px solid var(--line);
       border-radius: var(--radius);
-      padding: 22px;
+      padding: 24px;
       display: flex;
       flex-direction: column;
       gap: 10px;
-      transition: transform 0.18s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 6px 18px rgba(6, 27, 61, 0.03);
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
 
     .card:hover {
-      transform: translateY(-3px);
+      transform: translateY(-4px);
       border-color: var(--brand-line);
-      box-shadow: var(--shadow-card);
+      box-shadow: var(--shadow-hover);
     }
 
     .card.is-hidden { display: none; }
 
     .icon-box {
-      width: 44px;
-      height: 44px;
-      border-radius: 12px;
+      width: 46px;
+      height: 46px;
+      border-radius: 13px;
       display: grid;
       place-items: center;
-      font-size: 1.25rem;
+      font-size: 1.3rem;
       background: var(--brand-bg);
       border: 1px solid var(--brand-line);
     }
 
-    .card h3 { margin: 4px 0 0; font-size: 1.07rem; }
+    .card h3 { margin: 4px 0 0; font-size: 1.08rem; color: var(--brand-deep); }
     .card p { margin: 0; color: var(--muted); font-size: 0.92rem; }
 
     .tag {
       margin-top: auto;
       padding-top: 8px;
-      font-size: 0.78rem;
+      font-size: 0.79rem;
       color: var(--emerald-text);
       font-weight: 700;
     }
 
+    .card-link { cursor: pointer; }
+    .card-link .tag { color: var(--brand); }
+
+    /* Process Pillars */
     .pillars {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -457,32 +586,150 @@
     }
 
     .pillar {
-      background: var(--card);
+      background: #ffffff;
       border: 1px solid var(--line);
       border-radius: var(--radius);
-      padding: 22px;
+      padding: 24px;
+      position: relative;
+      box-shadow: 0 8px 20px rgba(6, 27, 61, 0.04);
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .pillar:hover {
+      transform: translateY(-3px);
+      border-color: var(--brand-line);
     }
 
     .pillar .num {
       display: inline-block;
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       font-weight: 800;
-      color: var(--pill-text);
-      background: var(--pill-bg);
-      border: 1px solid var(--pill-line);
+      color: #ffffff;
+      background: var(--navy-grad);
       border-radius: 999px;
-      padding: 3px 10px;
-      margin-bottom: 10px;
+      padding: 4px 11px;
+      margin-bottom: 12px;
     }
 
-    .pillar h3 { margin: 0 0 8px; font-size: 1.06rem; }
+    .pillar h3 { margin: 0 0 8px; font-size: 1.07rem; color: var(--brand-deep); }
     .pillar p { margin: 0; color: var(--muted); font-size: 0.9rem; }
 
-    .cta-box {
-      background: var(--cta-grad);
+    /* Student Reviews Section */
+    .rating-summary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: #ffffff;
+      border: 1px solid var(--gold-line);
+      box-shadow: 0 8px 20px rgba(245, 158, 11, 0.1);
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--brand-deep);
+      margin-top: 12px;
+    }
+
+    .rating-stars {
+      color: var(--gold);
+      letter-spacing: 1px;
+      font-size: 0.96rem;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 18px;
+    }
+
+    .review-card {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: 0 8px 22px rgba(6, 27, 61, 0.04);
+      transition: transform 0.18s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .review-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--brand-line);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .review-card.is-hidden { display: none; }
+
+    .review-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .country-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      background: var(--brand-bg);
       border: 1px solid var(--brand-line);
-      border-radius: 24px;
-      padding: 34px;
+      color: var(--text-soft);
+    }
+
+    .review-quote {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--text-soft);
+      line-height: 1.6;
+      flex: 1;
+    }
+
+    .review-footer {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+    }
+
+    .avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--navy-grad);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.84rem;
+      flex-shrink: 0;
+    }
+
+    .reviewer-meta strong {
+      display: block;
+      font-size: 0.92rem;
+      color: var(--brand-deep);
+      line-height: 1.25;
+    }
+
+    .reviewer-meta span {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    /* Contact / CTA */
+    .cta-box {
+      background: var(--navy-grad);
+      color: #ffffff;
+      border-radius: 28px;
+      padding: 40px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -490,7 +737,12 @@
       gap: 24px;
       box-shadow: var(--shadow-lg);
       overflow: hidden;
+      position: relative;
     }
+
+    .cta-box .eyebrow { color: #7dd3fc; }
+    .cta-box h2 { color: #ffffff; }
+    .cta-box .sub { color: rgba(255, 255, 255, 0.85); }
 
     .cta-content {
       flex: 1 1 360px;
@@ -501,15 +753,15 @@
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
-      margin-top: 16px;
+      margin-top: 18px;
     }
 
     .cta-badges span {
-      padding: 6px 12px;
+      padding: 6px 13px;
       border-radius: 999px;
-      background: var(--emerald-bg);
-      border: 1px solid var(--emerald-line);
-      color: var(--emerald-text);
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #ffffff;
       font-size: 0.82rem;
       font-weight: 600;
     }
@@ -517,16 +769,18 @@
     .btn-whatsapp {
       background: linear-gradient(135deg, #25d366, #16a34a);
       color: #ffffff;
-      box-shadow: 0 12px 28px rgba(37, 211, 102, 0.28);
-      padding: 14px 24px;
-      font-size: 0.96rem;
+      box-shadow: 0 14px 32px rgba(22, 163, 74, 0.35);
+      padding: 15px 26px;
+      font-size: 0.98rem;
+      border: 1px solid rgba(255, 255, 255, 0.25);
     }
 
     footer {
       border-top: 1px solid var(--line);
-      padding: 26px 0 36px;
+      padding: 28px 0 38px;
       color: var(--muted);
       font-size: 0.88rem;
+      background: rgba(255, 255, 255, 0.6);
     }
 
     .footer-inner {
@@ -538,13 +792,14 @@
     }
 
     @media (max-width: 960px) {
-      .hero { grid-template-columns: 1fr; padding: 24px 0 36px; gap: 26px; }
-      section { padding: 38px 0; }
+      .hero { grid-template-columns: 1fr; padding: 26px 0 36px; gap: 28px; }
+      .about-wrap { grid-template-columns: 1fr; padding: 24px; }
+      section { padding: 42px 0; }
       .pillars { grid-template-columns: 1fr 1fr; }
       nav.links { display: none; }
     }
 
-    @media (max-width: 540px) {
+    @media (max-width: 560px) {
       .nav { padding: 10px 0; gap: 10px; }
       .brand { gap: 9px; }
       .logo-frame { width: 46px; height: 32px; border-radius: 8px; }
@@ -559,17 +814,14 @@
         gap: 10px;
         margin-bottom: 22px;
       }
-      .hero-actions .btn { width: 100%; padding: 11px 8px; font-size: 0.81rem; }
+      .hero-actions .btn { width: 100%; padding: 11px 8px; font-size: 0.82rem; }
       .metrics { grid-template-columns: 1fr; }
       .showcase-card { padding: 18px; border-radius: 20px; }
-      .showcase-head { gap: 8px; margin-bottom: 12px; }
-      .showcase-head strong { font-size: 0.94rem; }
-      .showcase-head span { font-size: 0.68rem; padding: 4px 9px; }
       .dest-list { grid-template-columns: 1fr; }
-      .dest-list li { font-size: 0.85rem; }
-      .dest-list li.is-clickable a { padding: 8px 10px; }
+      .about-grid { grid-template-columns: 1fr; }
       .pillars { grid-template-columns: 1fr; }
-      .cta-box { padding: 20px; gap: 18px; }
+      .reviews-grid { grid-template-columns: 1fr; }
+      .cta-box { padding: 24px 20px; gap: 18px; }
       .cta-content { flex-basis: 100%; }
       .cta-box .btn { width: 100%; padding: 13px 14px; font-size: 0.88rem; }
     }
@@ -588,31 +840,34 @@
         </div>
       </a>
       <nav class="links" aria-label="Primary navigation">
+        <a href="#about">About</a>
         <a href="#services">Services</a>
         <a href="#destinations">Destinations</a>
         <a href="#process">Process</a>
-        <a href="#contact">Counseling</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
       </nav>
       <a class="btn btn-primary" href="https://wa.me/917997274552?text=Hi%20PathGo%20Overseas!%20I%20would%20like%20Free%20Study%20Abroad%20Counseling." target="_blank" rel="noopener noreferrer">Free Counseling</a>
     </div>
   </header>
 
   <main id="top" class="container">
+    <!-- Hero Section -->
     <section class="hero">
       <div>
-        <div class="pill">Study Abroad • Admissions • Visa Guidance</div>
-        <h1>Your Path to <span class="accent">Top Global Universities</span></h1>
+        <div class="pill"><span class="pill-dot"></span>Study Abroad • Admissions • Loans • Visa Guidance</div>
+        <h1>Your Trusted Path to <span class="accent">Top Global Universities</span></h1>
         <p class="lead">
-          PathGo Overseas guides ambitious students from profile evaluation and university shortlisting to scholarships, education loans, and student visa approval — transparently and step by step.
+          PathGo Overseas guides ambitious students from profile evaluation and university shortlisting to scholarships, education loans, and student visa approval — honestly, transparently, and step by step.
         </p>
         <div class="hero-actions">
           <a class="btn btn-gold" href="https://wa.me/917997274552?text=Hi%20PathGo%20Overseas!%20I%20would%20like%20Free%20Study%20Abroad%20Counseling." target="_blank" rel="noopener noreferrer">Free Counseling</a>
-          <a class="btn btn-ghost" href="#destinations">Top Countries</a>
+          <a class="btn btn-ghost" href="#reviews">Student Reviews ★ 4.9</a>
         </div>
         <div class="metrics">
           <div class="metric"><strong>1-on-1 Mentors</strong><span>Dedicated admission advisors</span></div>
-          <div class="metric"><strong>10+ Countries</strong><span>UK, USA, EU, UAE &amp; Asia</span></div>
-          <div class="metric"><strong>End-to-End</strong><span>Applications to visa approval</span></div>
+          <div class="metric"><strong>10+ Countries</strong><span>UK, USA, Germany, Ireland &amp; UAE</span></div>
+          <div class="metric"><strong>End-to-End</strong><span>Shortlisting to visa approval</span></div>
         </div>
       </div>
 
@@ -622,20 +877,65 @@
           <span>10 Country Guides</span>
         </div>
         <ul class="dest-list">
-          <li class="is-clickable"><a href="uk.html"><span>United Kingdom</span><small>Guide →</small></a></li>
-          <li class="is-clickable"><a href="usa.html"><span>United States</span><small>Guide →</small></a></li>
-          <li class="is-clickable"><a href="canada.html"><span>Canada</span><small>Guide →</small></a></li>
-          <li class="is-clickable"><a href="germany.html"><span>Germany</span><small>Guide →</small></a></li>
-          <li class="is-clickable"><a href="ireland.html"><span>Ireland</span><small>Guide →</small></a></li>
-          <li class="is-clickable"><a href="uae.html"><span>Dubai / UAE</span><small>Guide →</small></a></li>
-          <li class="is-clickable"><a href="singapore.html"><span>Singapore</span><small>Guide →</small></a></li>
-          <li class="is-clickable"><a href="switzerland.html"><span>Switzerland</span><small>Guide →</small></a></li>
-          <li class="is-clickable"><a href="italy.html"><span>Italy</span><small>Guide →</small></a></li>
-          <li class="is-clickable"><a href="france.html"><span>France</span><small>Guide →</small></a></li>
+          <li class="is-clickable"><a href="uk.html"><span>🇬🇧 United Kingdom</span><small>Guide →</small></a></li>
+          <li class="is-clickable"><a href="usa.html"><span>🇺🇸 United States</span><small>Guide →</small></a></li>
+          <li class="is-clickable"><a href="germany.html"><span>🇩🇪 Germany</span><small>Guide →</small></a></li>
+          <li class="is-clickable"><a href="ireland.html"><span>🇮🇪 Ireland</span><small>Guide →</small></a></li>
+          <li class="is-clickable"><a href="uae.html"><span>🇦🇪 Dubai / UAE</span><small>Guide →</small></a></li>
+          <li class="is-clickable"><a href="canada.html"><span>🇨🇦 Canada</span><small>Guide →</small></a></li>
+          <li class="is-clickable"><a href="singapore.html"><span>🇸🇬 Singapore</span><small>Guide →</small></a></li>
+          <li class="is-clickable"><a href="switzerland.html"><span>🇨🇭 Switzerland</span><small>Guide →</small></a></li>
+          <li class="is-clickable"><a href="italy.html"><span>🇮🇹 Italy</span><small>Guide →</small></a></li>
+          <li class="is-clickable"><a href="france.html"><span>🇫🇷 France</span><small>Guide →</small></a></li>
         </ul>
       </aside>
     </section>
 
+    <!-- About Us Section -->
+    <section id="about">
+      <div class="about-wrap">
+        <div class="about-copy">
+          <div class="eyebrow">About PathGo Overseas</div>
+          <h2>Honest Guidance Built Around Every Student's Future</h2>
+          <p>
+            At <strong>PathGo Overseas</strong>, we believe studying abroad should never feel overwhelming or confusing. Whether you are targeting top universities in the <strong>UK, USA, Germany, Ireland, or Dubai</strong>, our counselors focus on what truly fits your academic profile, career goals, and family budget — not one-size-fits-all suggestions.
+          </p>
+          <p style="margin-top:0;">
+            From your very first profile evaluation to SOP review, merit scholarship applications, RBI-compliant education loan documentation, and mock visa interviews, we walk with you personally on WhatsApp and 1-on-1 calls until you land safely on campus.
+          </p>
+          <div class="about-highlights">
+            <span class="about-chip">✓ Student-First Shortlisting</span>
+            <span class="about-chip">✓ Transparent Financial Guidance</span>
+            <span class="about-chip">✓ Dedicated Loan &amp; Visa Desk</span>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-stat-card">
+            <span class="stat-icon">🧭</span>
+            <strong>Profile-Driven Strategy</strong>
+            <span>Ambitious, target, and safe university shortlists tailored to your CGPA, IELTS/GRE, and budget.</span>
+          </div>
+          <div class="about-stat-card">
+            <span class="stat-icon">🏦</span>
+            <strong>Education Loan Experts</strong>
+            <span>Clear guidance on nationalized banks, private lenders, 28-day UKVI rules, and sanction letters.</span>
+          </div>
+          <div class="about-stat-card">
+            <span class="stat-icon">🎓</span>
+            <strong>Scholarship Focus</strong>
+            <span>Active tracking of merit bursaries, fee waivers, and early-bird grants to reduce tuition costs.</span>
+          </div>
+          <div class="about-stat-card">
+            <span class="stat-icon">🛂</span>
+            <strong>High Visa Confidence</strong>
+            <span>Document verification and 1-on-1 mock F-1, UKVI credibility, and APS/blocked-account prep.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
     <section id="services">
       <div class="section-head">
         <div>
@@ -644,10 +944,10 @@
           <p class="sub">Personalized guidance at every stage of your overseas education journey.</p>
         </div>
         <div class="filters" role="group" aria-label="Filter services">
-          <button class="filter-btn active" type="button" data-filter="all">All (6)</button>
-          <button class="filter-btn" type="button" data-filter="admissions">Admissions</button>
-          <button class="filter-btn" type="button" data-filter="finance">Funding &amp; Exams</button>
-          <button class="filter-btn" type="button" data-filter="visa">Visa &amp; Travel</button>
+          <button class="filter-btn service-filter-btn active" type="button" data-filter="all">All (6)</button>
+          <button class="filter-btn service-filter-btn" type="button" data-filter="admissions">Admissions</button>
+          <button class="filter-btn service-filter-btn" type="button" data-filter="finance">Funding &amp; Exams</button>
+          <button class="filter-btn service-filter-btn" type="button" data-filter="visa">Visa &amp; Travel</button>
         </div>
       </div>
 
@@ -696,6 +996,7 @@
       </div>
     </section>
 
+    <!-- Destinations Section -->
     <section id="destinations">
       <div class="section-head">
         <div>
@@ -706,63 +1007,64 @@
       </div>
       <div class="grid-cards">
         <a class="card card-link" href="uk.html">
-          <h3>Study in the UK</h3>
+          <h3>🇬🇧 Study in the UK</h3>
           <p>World-renowned 1-year Master's programs, Russell Group universities, and Graduate Route post-study work visa.</p>
           <span class="tag">Jan · May · Sep Intakes · View Full Guide →</span>
         </a>
         <a class="card card-link" href="usa.html">
-          <h3>Study in the USA</h3>
+          <h3>🇺🇸 Study in the USA</h3>
           <p>Leading research universities, flexible curricula, assistantships, and up to 36 months of STEM OPT.</p>
           <span class="tag">Spring · Fall Intakes · View Full Guide →</span>
         </a>
-        <a class="card card-link" href="canada.html">
-          <h3>Study in Canada</h3>
-          <p>Co-op degree programs, affordable tuition compared to peers, and clear Post-Graduation Work Permit options.</p>
-          <span class="tag">Jan · May · Sep Intakes · View Full Guide →</span>
-        </a>
-        <article class="card">
-          <h3>Study in Australia</h3>
-          <p>Top Group of Eight universities, vibrant student cities, and generous post-study work rights.</p>
-          <span class="tag">Feb · Jul · Nov Intakes</span>
-        </article>
         <a class="card card-link" href="germany.html">
-          <h3>Study in Germany</h3>
+          <h3>🇩🇪 Study in Germany</h3>
           <p>Public universities with minimal or zero tuition fees, strong engineering programs, and 18-month job-seeker visa.</p>
           <span class="tag">Summer · Winter Intakes · View Full Guide →</span>
         </a>
         <a class="card card-link" href="ireland.html">
-          <h3>Study in Ireland</h3>
+          <h3>🇮🇪 Study in Ireland</h3>
           <p>Europe's tech and pharma hub with English-taught Master's degrees and 2-year stay-back opportunities.</p>
           <span class="tag">Jan · Apr · Sep Intakes · View Full Guide →</span>
         </a>
         <a class="card card-link" href="uae.html">
-          <h3>Study in Dubai / UAE</h3>
+          <h3>🇦🇪 Study in Dubai / UAE</h3>
           <p>50+ international branch campuses (UK/AU/US/Indian degrees), zero proof of funds, and ~2-week eVisa.</p>
           <span class="tag">Sep · Jan · Rolling Intakes · View Full Guide →</span>
         </a>
+        <a class="card card-link" href="canada.html">
+          <h3>🇨🇦 Study in Canada</h3>
+          <p>Co-op degree programs, affordable tuition compared to peers, and clear Post-Graduation Work Permit options.</p>
+          <span class="tag">Jan · May · Sep Intakes · View Full Guide →</span>
+        </a>
+        <article class="card">
+          <h3>🇦🇺 Study in Australia</h3>
+          <p>Top Group of Eight universities, vibrant student cities, and generous post-study work rights.</p>
+          <span class="tag">Feb · Jul · Nov Intakes</span>
+        </article>
         <a class="card card-link" href="singapore.html">
-          <h3>Study in Singapore</h3>
+          <h3>🇸🇬 Study in Singapore</h3>
           <p>Asian business &amp; MNC hub awarding UK, AU, US &amp; EU degrees with fast ICA Student Pass processing.</p>
           <span class="tag">Quarterly &amp; Rolling Intakes · View Full Guide →</span>
         </a>
         <a class="card card-link" href="switzerland.html">
-          <h3>Study in Switzerland</h3>
+          <h3>🇨🇭 Study in Switzerland</h3>
           <p>World capital of Hospitality, Luxury &amp; Finance with 6-month study + 6-month paid internship terms.</p>
           <span class="tag">Paid Internships · View Full Guide →</span>
         </a>
         <a class="card card-link" href="italy.html">
-          <h3>Study in Italy</h3>
+          <h3>🇮🇹 Study in Italy</h3>
           <p>Global Fashion, Design, Business &amp; Engineering hub with 20 hrs/wk work rights and 1-year stay-back.</p>
           <span class="tag">Schengen Access · View Full Guide →</span>
         </a>
         <a class="card card-link" href="france.html">
-          <h3>Study in France</h3>
+          <h3>🇫🇷 Study in France</h3>
           <p>Triple-accredited Grandes Écoles with paid internships, MOI waivers, and 2-year RNCP Master's PSW.</p>
           <span class="tag">Spring · Winter Intakes · View Full Guide →</span>
         </a>
       </div>
     </section>
 
+    <!-- Process Section -->
     <section id="process">
       <div class="section-head">
         <div>
@@ -794,13 +1096,299 @@
       </div>
     </section>
 
+    <!-- Student Reviews Section -->
+    <section id="reviews">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Student Experiences</div>
+          <h2>What Our Students Say About PathGo Overseas</h2>
+          <p class="sub">Real stories from students guided across the UK, USA, Germany, Ireland, and Dubai.</p>
+          <div class="rating-summary">
+            <span class="rating-stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <span>4.9 / 5 Student Satisfaction · Transparent End-to-End Guidance</span>
+          </div>
+        </div>
+        <div class="filters" role="group" aria-label="Filter reviews by country">
+          <button class="filter-btn review-filter-btn active" type="button" data-country="all">All (17)</button>
+          <button class="filter-btn review-filter-btn" type="button" data-country="uk">🇬🇧 UK (6)</button>
+          <button class="filter-btn review-filter-btn" type="button" data-country="usa">🇺🇸 USA (4)</button>
+          <button class="filter-btn review-filter-btn" type="button" data-country="germany">🇩🇪 Germany (3)</button>
+          <button class="filter-btn review-filter-btn" type="button" data-country="ireland">🇮🇪 Ireland (2)</button>
+          <button class="filter-btn review-filter-btn" type="button" data-country="dubai">🇦🇪 Dubai (2)</button>
+        </div>
+      </div>
+
+      <div class="reviews-grid" id="reviewsGrid">
+        <!-- Priority 1: UK (6 Reviews) -->
+        <article class="review-card" data-country="uk">
+          <div class="review-top">
+            <span class="country-badge">🇬🇧 United Kingdom</span>
+            <span class="rating-stars">★★★★★</span>
+          </div>
+          <p class="review-quote">"I had no idea how the UKVI 28-day financial rule or London living expense proof worked. PathGo Overseas explained the £14,130 requirement clearly, shortlisted affordable universities, and helped me get my CAS and UK visa without a single delay."</p>
+          <div class="review-footer">
+            <div class="avatar">SK</div>
+            <div class="reviewer-meta">
+              <strong>Sai Kiran Reddy</strong>
+              <span>MSc Data Science · University of Hertfordshire, UK</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card" data-country="uk">
+          <div class="review-top">
+            <span class="country-badge">🇬🇧 United Kingdom</span>
+            <span class="rating-stars">★★★★★</span>
+          </div>
+          <p class="review-quote">"The best thing about PathGo Overseas is their honesty. They never pushed random colleges—instead they reviewed my profile, helped me secure a £5,000 merit scholarship, and guided my mock credibility interview until I felt 100% confident."</p>
+          <div class="review-footer">
+            <div class="avatar">AS</div>
+            <div class="reviewer-meta">
+              <strong>Ananya Sharma</strong>
+              <span>MSc Business Analytics · University of Strathclyde, UK</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card" data-country="uk">
+          <div class="review-top">
+            <span class="country-badge">🇬🇧 United Kingdom</span>
+            <span class="rating-stars">★★★★★</span>
+          </div>
+          <p class="review-quote">"From university shortlisting to education loan sanction letter and visa filing, everything happened smoothly on WhatsApp and scheduled calls. I received my unconditional offer within three weeks and got my UK Student Visa approved in the first go."</p>
+          <div class="review-footer">
+            <div class="avatar">KV</div>
+            <div class="reviewer-meta">
+              <strong>Karthikeya Varma</strong>
+              <span>MSc Cyber Security · Coventry University, UK</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card" data-country="uk">
+          <div class="review-top">
+            <span class="country-badge">🇬🇧 United Kingdom</span>
+            <span class="rating-stars">★★★★★</span>
+          </div>
+          <p class="review-quote">"My family was worried about tuition fees and Outside London living costs (£10,827). PathGo broke down every expense transparently, helped me get an IELTS waiver through MOI, and arranged my pre-departure accommodation checklist."</p>
+          <div class="review-footer">
+            <div class="avatar">MC</div>
+            <div class="reviewer-meta">
+              <strong>Meghana Chowdary</strong>
+              <span>MBA Global · University of Greenwich, UK</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card" data-country="uk">
+          <div class="review-top">
+            <span class="country-badge">🇬🇧 United Kingdom</span>
+            <span class="rating-stars">★★★★★</span>
+          </div>
+          <p class="review-quote">"Getting into a Russell Group university felt intimidating until PathGo edited my SOP and LORs cleanly. Their team answered every late-night doubt patiently and guided both my admission and bank loan disbursement seamlessly."</p>
+          <div class="review-footer">
+            <div class="avatar">HV</div>
+            <div class="reviewer-meta">
+              <strong>Harsha Vardhan</strong>
+              <span>MSc Artificial Intelligence · University of Birmingham, UK</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card" data-country="uk">
+          <div class="review-top">
+            <span class="country-badge">🇬🇧 United Kingdom</span>
+            <span class="rating-stars">★★★★★</span>
+          </div>
+          <p class="review-quote">"No hidden charges, zero false promises. My counselor tracked my CAS interview dates, verified my parents' FD and bank consent letter line by line, and ensured my UK visa arrived well ahead of my September intake flight."</p>
+          <div class="review-footer">
+            <div class="avatar">DS</div>
+            <div class="reviewer-meta">
+              <strong>Divya Sri</strong>
+              <span>MSc International Management · University of Leeds, UK</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Priority 2: USA (4 Reviews) -->
+        <article class="review-card" data-country="usa">
+          <div class="review-top">
+            <span class="country-badge">🇺🇸 United States</span>
+            <span class="rating-stars">★★★★★</span>
+          </div>
+          <p class="review-quote">"PathGo Overseas gave me a realistic shortlist of ambitious, target, and safe US universities. Their SOP refinement and F-1 visa mock interviews prepared me so well that my visa officer approved my passport in under two minutes!"</p>
+          <div class="review-footer">
+            <div class="avatar">RN</div>
+            <div class="reviewer-meta">
+              <strong>Rohit Naidu</strong>
+              <span>MS Computer Science · Arizona State University, USA</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card" data-country="usa">
+          <div class="review-top">
+            <span class="country-badge">🇺🇸 United States</span>
+            <span class="rating-stars">★★★★★</span>
+          </div>
+          <p class="review-quote">"I got confused with DS-160 details, SEVIS fee, and I-20 financial documentation. PathGo double-checked every single page, guided my education loan process, and helped me land an admit with a partial scholarship at UT Dallas."</p>
+          <div class="review-footer">
+            <div class="avatar">SL</div>
+            <div class="reviewer-meta">
+              <strong>Sneha Latha</strong>
+              <span>MS Business Analytics · UT Dallas, USA</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card" data-country="usa">
+          <div class="review-top">
+            <span class="country-badge">🇺🇸 United States</span>
+            <span class="rating-stars">★★★★★</span>
+          </div>
+          <p class="review-quote">"What stood out was how responsive their mentors were on WhatsApp. Even during peak Fall deadline rush, they followed up on my LOR submissions, compared loan interest options for my family, and coached me thoroughly for the US consulate interview."</p>
+          <div class="review-footer">
+            <div class="avatar">PT</div>
+            <div class="reviewer-meta">
+              <strong>Pranav Teja</strong>
+              <span>MS Data Science · Northeastern University, USA</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card" data-country="usa">
+          <div class="review-top">
+            <span class="country-badge">🇺🇸 United States</span>
+            <span class="rating-stars">★★★★★</span>
+          </div>
+          <p class="review-quote">"I came to PathGo after another agency confused my STEM OPT choices. PathGo clarified US curriculum flexibility, helped me target STEM-designated programs, and supported me right up to pre-departure forex and housing setup."</p>
+          <div class="review-footer">
+            <div class="avatar">KR</div>
+            <div class="reviewer-meta">
+              <strong>Keerthi Reddy</strong>
+              <span>MS Information Systems · University of South Florida, USA</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Priority 3: Germany (3 Reviews) -->
+        <article class="review-card" data-country="germany">
+          <div class="review-top">
+            <span class="country-badge">🇩🇪 Germany</span>
+            <span class="rating-stars">★★★★★</span>
+          </div>
+          <p class="review-quote">"Applying to zero-tuition German public universities requires strict timelines. PathGo guided my APS certificate verification, Expatrio blocked account setup, and German CV formatting cleanly so I didn't miss the Winter intake deadline."</p>
+          <div class="review-footer">
+            <div class="avatar">VK</div>
+            <div class="reviewer-meta">
+              <strong>Vivek Kulkarni</strong>
+              <span>MSc Mechanical Engineering · RWTH Aachen, Germany</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card" data-country="germany">
+          <div class="review-top">
+            <span class="country-badge">🇩🇪 Germany</span>
+            <span class="rating-stars">★★★★★</span>
+          </div>
+          <p class="review-quote">"From Bavarian grade conversion to uni-assist portal tracking and VFS visa documentation, PathGo handled every detail patiently. Studying at a top public university with minimal tuition was only possible because of their transparent advice."</p>
+          <div class="review-footer">
+            <div class="avatar">NR</div>
+            <div class="reviewer-meta">
+              <strong>Niharika Rao</strong>
+              <span>MSc Computer Science · TU Munich, Germany</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card" data-country="germany">
+          <div class="review-top">
+            <span class="country-badge">🇩🇪 Germany</span>
+            <span class="rating-stars">★★★★★</span>
+          </div>
+          <p class="review-quote">"Their SOP &amp; Letter of Motivation feedback made a huge difference for my German engineering application. My counselor kept my parents updated at every milestone from APS approval to my German Student Visa stamp."</p>
+          <div class="review-footer">
+            <div class="avatar">SP</div>
+            <div class="reviewer-meta">
+              <strong>Surya Prakash</strong>
+              <span>MSc Automotive Systems · University of Stuttgart, Germany</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Priority 4: Ireland (2 Reviews) -->
+        <article class="review-card" data-country="ireland">
+          <div class="review-top">
+            <span class="country-badge">🇮🇪 Ireland</span>
+            <span class="rating-stars">★★★★★</span>
+          </div>
+          <p class="review-quote">"PathGo showed me why Ireland is Europe's tech hub with a 2-year stay-back visa. They helped me secure an early admit at UCD along with a merit bursary and checked every financial document before my Irish visa submission."</p>
+          <div class="review-footer">
+            <div class="avatar">TG</div>
+            <div class="reviewer-meta">
+              <strong>Tejaswini Goud</strong>
+              <span>MSc Cloud Computing · University College Dublin, Ireland</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card" data-country="ireland">
+          <div class="review-top">
+            <span class="country-badge">🇮🇪 Ireland</span>
+            <span class="rating-stars">★★★★★</span>
+          </div>
+          <p class="review-quote">"My counselor matched my pharma background with Ireland's top industry-linked programs. Their guidance on medical insurance, accommodation, and visa fee filing made my transition to Dublin completely stress-free."</p>
+          <div class="review-footer">
+            <div class="avatar">AB</div>
+            <div class="reviewer-meta">
+              <strong>Arjun Babu</strong>
+              <span>MSc Pharmaceutical Business · Trinity College Dublin, Ireland</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Priority 5: Dubai / UAE (2 Reviews) -->
+        <article class="review-card" data-country="dubai">
+          <div class="review-top">
+            <span class="country-badge">🇦🇪 Dubai / UAE</span>
+            <span class="rating-stars">★★★★★</span>
+          </div>
+          <p class="review-quote">"I wanted an internationally accredited UK degree without spending huge amounts on bank proof of funds. PathGo guided me to Heriot-Watt Dubai, handled my application fast, and my UAE student eVisa arrived in just two weeks!"</p>
+          <div class="review-footer">
+            <div class="avatar">FB</div>
+            <div class="reviewer-meta">
+              <strong>Farhana Begum</strong>
+              <span>MBA Global Business · Heriot-Watt University Dubai, UAE</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card" data-country="dubai">
+          <div class="review-top">
+            <span class="country-badge">🇦🇪 Dubai / UAE</span>
+            <span class="rating-stars">★★★★★</span>
+          </div>
+          <p class="review-quote">"My parents preferred a safe, close-to-India destination with global exposure. PathGo Overseas explained Dubai campus options honestly, helped me get a merit fee discount, and completed the admission and visa smoothly."</p>
+          <div class="review-footer">
+            <div class="avatar">NV</div>
+            <div class="reviewer-meta">
+              <strong>Nikhil Verma</strong>
+              <span>BSc Computer Science · Middlesex University Dubai, UAE</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact / CTA Section -->
     <section id="contact">
       <div class="cta-box">
         <div class="cta-content">
           <div class="eyebrow">Start Your Application</div>
           <h2>Chat Directly on WhatsApp</h2>
           <p class="sub">
-            Connect directly with PathGo Overseas on WhatsApp (<strong>+91 79972 74552</strong>) for university shortlisting, scholarship guidance, and student visa support.
+            Connect directly with PathGo Overseas on WhatsApp (<strong>+91 79972 74552</strong>) for university shortlisting, scholarship guidance, education loans, and student visa support.
           </p>
           <div class="cta-badges">
             <span>✓ Transparent Process</span>
@@ -822,20 +1410,36 @@
         <div class="logo-frame"><img src="assets/logo.png" alt="PathGo Overseas Logo"></div>
         <span><strong>PathGo Overseas</strong> · Global Education Consultants</span>
       </div>
-      <a href="https://wa.me/917997274552" target="_blank" rel="noopener noreferrer">WhatsApp: +91 79972 74552 · UK · USA · Canada · Germany · Ireland · UAE · Singapore · Switzerland · Italy · France</a>
+      <a href="https://wa.me/917997274552" target="_blank" rel="noopener noreferrer">WhatsApp: +91 79972 74552 · UK · USA · Germany · Ireland · UAE · Canada · Singapore · Switzerland · Italy · France</a>
     </div>
   </footer>
 
   <script>
-    const filterButtons = document.querySelectorAll('.filter-btn');
-    const cards = document.querySelectorAll('#servicesGrid .card');
-    filterButtons.forEach(btn => {
+    // Services Filter
+    const serviceButtons = document.querySelectorAll('.service-filter-btn');
+    const serviceCards = document.querySelectorAll('#servicesGrid .card');
+    serviceButtons.forEach(btn => {
       btn.addEventListener('click', () => {
-        filterButtons.forEach(b => b.classList.remove('active'));
+        serviceButtons.forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
         const filter = btn.dataset.filter;
-        cards.forEach(card => {
+        serviceCards.forEach(card => {
           const match = filter === 'all' || card.dataset.cat === filter;
+          card.classList.toggle('is-hidden', !match);
+        });
+      });
+    });
+
+    // Student Reviews Country Filter
+    const reviewButtons = document.querySelectorAll('.review-filter-btn');
+    const reviewCards = document.querySelectorAll('#reviewsGrid .review-card');
+    reviewButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        reviewButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const country = btn.dataset.country;
+        reviewCards.forEach(card => {
+          const match = country === 'all' || card.dataset.country === country;
           card.classList.toggle('is-hidden', !match);
         });
       });

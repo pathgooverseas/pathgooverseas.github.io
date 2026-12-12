@@ -1,0 +1,757 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f9ff">
+  <title>Study in Germany — PathGo Overseas</title>
+  <meta name="description" content="Complete Study in Germany guide from PathGo Overseas: German & Non-German institutions, 3-year Bachelor's acceptance, Blocked Account (€11,904), APS Certificate, dMAT update, and Student Visa process.">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f4f9ff;
+      --header-bg: rgba(244, 249, 255, 0.92);
+      --card: rgba(255, 255, 255, 0.96);
+      --card-grad: linear-gradient(160deg, #ffffff, #e8f4ff);
+      --cta-grad: linear-gradient(135deg, #ffffff, #e6f4ff);
+      --surface-subtle: rgba(0, 82, 204, 0.045);
+      --surface-subtle-line: rgba(0, 114, 255, 0.12);
+      --line: rgba(7, 42, 96, 0.12);
+      --text: #072047;
+      --text-soft: #0f356e;
+      --muted: #3b5984;
+      --brand: #0066e6;
+      --brand-deep: #072a60;
+      --brand-bg: rgba(0, 114, 255, 0.1);
+      --brand-line: rgba(0, 114, 255, 0.28);
+      --sky-bg: rgba(0, 168, 232, 0.1);
+      --sky-line: rgba(0, 168, 232, 0.28);
+      --sky-text: #0369a1;
+      --shadow-lg: 0 20px 50px rgba(7, 42, 96, 0.09), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+      --grid-line: rgba(0, 114, 255, 0.055);
+      --radius: 18px;
+      --max: 1140px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(880px 500px at 10% -5%, var(--brand-bg), transparent 60%),
+        radial-gradient(740px 440px at 90% 8%, var(--sky-bg), transparent 58%),
+        var(--bg);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    .grid-bg {
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(var(--grid-line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+      background-size: 46px 46px;
+      pointer-events: none;
+      z-index: -1;
+      mask-image: radial-gradient(circle at 50% 25%, #000 35%, transparent 90%);
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(var(--max), calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      background: var(--header-bg);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 11px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      min-width: 0;
+    }
+
+    .logo-frame {
+      width: 54px;
+      height: 38px;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #ffffff;
+      border: 1px solid var(--brand-line);
+      box-shadow: 0 6px 18px rgba(2, 132, 199, 0.18);
+      flex-shrink: 0;
+    }
+
+    .logo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transform: scale(1.16);
+      display: block;
+    }
+
+    .brand-text strong {
+      display: block;
+      font-size: 1.02rem;
+      line-height: 1.15;
+      white-space: nowrap;
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 0.66rem;
+      color: var(--brand);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      line-height: 1.1;
+      white-space: nowrap;
+      flex-shrink: 0;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.16s ease;
+    }
+
+    .btn:hover { transform: translateY(-1px); }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #0072ff, #00c6ff);
+      color: #ffffff;
+      box-shadow: 0 10px 24px rgba(0, 114, 255, 0.25);
+    }
+
+    .btn-ghost {
+      background: var(--surface-subtle);
+      border-color: var(--line);
+      color: var(--text);
+    }
+
+    .btn-whatsapp {
+      background: linear-gradient(135deg, #25d366, #16a34a);
+      color: #ffffff;
+      box-shadow: 0 12px 28px rgba(37, 211, 102, 0.26);
+      padding: 14px 22px;
+      font-size: 0.94rem;
+    }
+
+    .hero { padding: 36px 0 28px; }
+
+    .crumb {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--brand);
+      margin-bottom: 14px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--brand-bg);
+      border: 1px solid var(--brand-line);
+      color: var(--brand-deep);
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.85rem, 4vw, 2.9rem);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+    }
+
+    h1 .accent { color: var(--brand); }
+
+    .lead {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 1.02rem;
+      max-width: 740px;
+    }
+
+    .jump-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .jump-nav a {
+      padding: 7px 13px;
+      border-radius: 999px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      color: var(--text-soft);
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .jump-nav a:hover {
+      border-color: var(--brand);
+      color: var(--brand);
+    }
+
+    .facts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+    }
+
+    .fact {
+      background: var(--card-grad);
+      border: 1px solid var(--brand-line);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .fact small {
+      display: block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--brand);
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .fact strong {
+      display: block;
+      font-size: 0.98rem;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    .fact span {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    section { padding: 34px 0; }
+
+    .eyebrow {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--brand);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    h2 {
+      margin: 0 0 8px;
+      font-size: clamp(1.38rem, 2.8vw, 1.95rem);
+      letter-spacing: -0.02em;
+    }
+
+    .sub {
+      color: var(--muted);
+      margin: 0 0 20px;
+      max-width: 700px;
+    }
+
+    .grid-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .card h3 {
+      margin: 0;
+      font-size: 1.03rem;
+      color: var(--text);
+    }
+
+    .card p, .card li {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.91rem;
+    }
+
+    .card ul {
+      margin: 4px 0 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 6px;
+    }
+
+    .tag {
+      margin-top: auto;
+      padding-top: 6px;
+      font-size: 0.78rem;
+      color: var(--sky-text);
+      font-weight: 700;
+    }
+
+    .table-wrap {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow-x: auto;
+      box-shadow: var(--shadow-lg);
+      margin-top: 16px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 640px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--line);
+      font-size: 0.91rem;
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--brand-bg);
+      color: var(--brand-deep);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-weight: 800;
+    }
+
+    tr:last-child td { border-bottom: 0; }
+
+    .split-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .notice-box {
+      background: var(--sky-bg);
+      border: 1px solid var(--sky-line);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+
+    .notice-box h3 { color: var(--sky-text); margin: 0 0 8px; font-size: 1.02rem; }
+
+    .uni-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .uni-chip {
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--surface-subtle-line);
+      color: var(--text-soft);
+      font-size: 0.83rem;
+      font-weight: 600;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .step {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+
+    .step .num {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: var(--brand-deep);
+      background: var(--brand-bg);
+      border: 1px solid var(--brand-line);
+      border-radius: 999px;
+      padding: 3px 10px;
+      margin-bottom: 10px;
+    }
+
+    .step h3 { margin: 0 0 8px; font-size: 1.02rem; }
+    .step p { margin: 0; color: var(--muted); font-size: 0.9rem; }
+
+    .cta-box {
+      background: var(--cta-grad);
+      border: 1px solid var(--brand-line);
+      border-radius: 24px;
+      padding: 32px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+    }
+
+    .cta-content { flex: 1 1 340px; min-width: 0; }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 24px 0 34px;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    @media (max-width: 820px) {
+      .split-2 { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 540px) {
+      .nav { padding: 10px 0; gap: 8px; }
+      .logo-frame { width: 46px; height: 32px; border-radius: 8px; }
+      .brand-text strong { font-size: 0.92rem; }
+      .brand-text span { font-size: 0.58rem; letter-spacing: 0.03em; }
+      .btn { padding: 8px 12px; font-size: 0.78rem; }
+      .hero { padding: 20px 0 18px; }
+      section { padding: 24px 0; }
+      .cta-box { padding: 20px; }
+      .cta-content { flex-basis: 100%; }
+      .btn-whatsapp { width: 100%; padding: 13px 12px; font-size: 0.86rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="grid-bg"></div>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <div class="logo-frame"><img src="assets/logo.png" alt="PathGo Overseas Logo"></div>
+        <div class="brand-text">
+          <strong>PathGo Overseas</strong>
+          <span>Global Education Consultants</span>
+        </div>
+      </a>
+      <div class="nav-actions">
+        <a class="btn btn-ghost" href="index.html">← Home</a>
+        <a class="btn btn-primary" href="https://wa.me/917997274552?text=Hi%20PathGo%20Overseas!%20I%20want%20free%20counseling%20for%20Study%20in%20Germany." target="_blank" rel="noopener noreferrer">Free Counseling</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 1. Quick Overview -->
+    <section class="hero" id="overview">
+      <a class="crumb" href="index.html">← Back to PathGo Overseas Home</a>
+      <div class="pill">Complete Destination Guide · Germany</div>
+      <h1>Study in <span class="accent">Germany</span></h1>
+      <p class="lead">
+        Europe's largest economy &amp; global engineering powerhouse — offering English-taught degrees, 3-year Bachelor's acceptance, strong part-time wages, and an 18-month post-study stay-back visa.
+      </p>
+
+      <nav class="jump-nav" aria-label="Germany Guide Sections">
+        <a href="#why-germany">Why Germany</a>
+        <a href="#institutions">Institutions &amp; Durations</a>
+        <a href="#blocked-account">Blocked Account</a>
+        <a href="#aps-dmat">APS &amp; dMAT</a>
+        <a href="#visa-flow">Documents &amp; Visa</a>
+      </nav>
+
+      <div class="facts-grid">
+        <div class="fact">
+          <small>Location &amp; Size</small>
+          <strong>Central Europe · 16 Federal States</strong>
+          <span>Largest Economy in Europe &amp; EU Member</span>
+        </div>
+        <div class="fact">
+          <small>Capital &amp; Student Cities</small>
+          <strong>Berlin &amp; 6+ Major Cities</strong>
+          <span>Berlin (Capital), Munich, Frankfurt/Heidelberg, Hamburg, Cologne, Leipzig, Düsseldorf</span>
+        </div>
+        <div class="fact">
+          <small>Currency</small>
+          <strong>Euro (€ EUR)</strong>
+          <span>Blocked Account &amp; tuition calculated in EUR (€)</span>
+        </div>
+        <div class="fact">
+          <small>Language</small>
+          <strong>German &amp; English-Taught</strong>
+          <span>Wide range of <strong>English-taught</strong> Bachelor's &amp; Master's programs</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Why Study in Germany -->
+    <section id="why-germany">
+      <div class="eyebrow">01 · Key Advantages</div>
+      <h2>Why Study in Germany?</h2>
+      <p class="sub">Engineering excellence, 3-year degree acceptance, high hourly wages, and strong PR pathways.</p>
+      <div class="grid-cards">
+        <article class="card">
+          <h3>⚙️ World-Class Engineering &amp; Tech Hub</h3>
+          <p>Globally ranked universities famous for engineering, automotive, IT, manufacturing, and applied research — home to global giants like <strong>BMW, Siemens, and SAP</strong>.</p>
+        </article>
+        <article class="card">
+          <h3>🎓 3-Year Indian Bachelor's Accepted</h3>
+          <p>3-year degrees are widely accepted for Master's admissions (<em>select courses may require 4 years</em>).</p>
+        </article>
+        <article class="card">
+          <h3>💶 Strong Part-Time Earnings</h3>
+          <p>International students can work <strong>20 hours/week</strong> earning an average of <strong>€12–€19/hour</strong> (<em>German language skills help unlock higher pay</em>).</p>
+        </article>
+        <article class="card">
+          <h3>🛂 18-Month Stay-Back &amp; Fast PR Path</h3>
+          <p>Up to <strong>18 months</strong> post-study work/job-search visa for non-EU graduates, with a clear path toward Permanent Residency (typically after 5 years of work, or faster for eligible graduates).</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Institution Categories & Program Durations -->
+    <section id="institutions">
+      <div class="eyebrow">02 · Universities &amp; Entry Criteria</div>
+      <h2>Institution Categories &amp; Program Durations</h2>
+
+      <div class="split-2">
+        <div class="card">
+          <h3>German Universities <em>(APS Certificate Required)</em></h3>
+          <p>Public &amp; private state-recognized German universities:</p>
+          <div class="uni-chips">
+            <span class="uni-chip">SRH University</span>
+            <span class="uni-chip">CBS Business School</span>
+            <span class="uni-chip">Munich Business School</span>
+            <span class="uni-chip">University of Europe for Applied Sciences</span>
+            <span class="uni-chip">Berlin International College</span>
+            <span class="uni-chip">German International College</span>
+            <span class="uni-chip">Public &amp; Private Universities</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Non-German Institutions in Germany <em>(APS NOT Required)</em></h3>
+          <p>International campuses &amp; partner institutions operating in Germany:</p>
+          <div class="uni-chips">
+            <span class="uni-chip">Arden University</span>
+            <span class="uni-chip">EU Business School</span>
+            <span class="uni-chip">BSBI (Berlin)</span>
+            <span class="uni-chip">Lancaster University (Leipzig)</span>
+            <span class="uni-chip">Schiller International University</span>
+            <span class="uni-chip">ICN Business School</span>
+            <span class="uni-chip">New European College</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Program Level</th>
+              <th>Duration</th>
+              <th>Academic Requirement</th>
+              <th>English Requirement</th>
+              <th>Key Note</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Bachelor's (UG)</strong></td>
+              <td>3–4 Years</td>
+              <td>Min. 70%+ in 12th Std</td>
+              <td>IELTS 6.5 <em>(no band &lt; 6.0)</em></td>
+              <td>German Univs need 13 yrs education (1st yr India Bachelor's OR 1-yr Studienkolleg); Non-German Univs accept 12 yrs</td>
+            </tr>
+            <tr>
+              <td><strong>Master's (PG)</strong></td>
+              <td>1–2 Years</td>
+              <td>Min. 65%+ in Bachelor's</td>
+              <td>IELTS 6.5 <em>(no band &lt; 6.0)</em></td>
+              <td>3-year Bachelor's widely accepted; GRE not mandatory</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 4. Blocked Account & Health Insurance -->
+    <section id="blocked-account">
+      <div class="eyebrow">03 · Financial Proof</div>
+      <h2>Blocked Account (Sperrkonto) &amp; Health Insurance</h2>
+      <div class="grid-cards">
+        <article class="card">
+          <h3>🏦 Mandatory Living Proof</h3>
+          <p>German Blocked Account (<strong>Fintiba</strong> / <strong>Expatrio</strong>) at <strong>€992/month</strong> (<strong>12 months = €11,904</strong>).</p>
+          <span class="tag">Required for German Student Visa</span>
+        </article>
+        <article class="card">
+          <h3>💶 Estimated Total Deposit</h3>
+          <p>Approx. <strong>€12,200</strong> (includes ~€49 setup fee, €60 annual maintenance, and €100 buffer).</p>
+          <span class="tag">Returned Monthly Upon Arrival</span>
+        </article>
+        <article class="card">
+          <h3>🏥 Health &amp; Travel Insurance</h3>
+          <p>Mandatory under German law — issued complimentary along with most Blocked Account packages.</p>
+          <span class="tag">Bundled With Fintiba / Expatrio</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. APS Certificate & Upcoming dMAT Update -->
+    <section id="aps-dmat">
+      <div class="eyebrow">04 · Mandatory Verifications</div>
+      <h2>APS Certificate &amp; Upcoming dMAT Update</h2>
+      <div class="split-2">
+        <div class="notice-box">
+          <h3>📄 APS (Akademische Prüfstelle) Verification</h3>
+          <p style="font-size:0.91rem;color:var(--text-soft);margin:0;">
+            Mandatory for <strong>German Universities</strong> (<strong>Processing Fee: ₹18,000</strong> via APS India portal + document courier). <em>Not needed for Non-German institutions in Germany.</em>
+          </p>
+        </div>
+        <div class="notice-box">
+          <h3>💻 Digital Master Test (dMAT) — Summer 2027+</h3>
+          <p style="font-size:0.91rem;color:var(--text-soft);margin:0;">
+            Required from <strong>Summer 2027 onwards</strong> for eligible Master's applicants in Engineering, CS, IT, Business, Commerce, Economics &amp; Finance (<strong>Exam Fee: €150</strong>, approx. ₹16,000–₹17,000).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Documents & Student Visa Flow -->
+    <section id="visa-flow">
+      <div class="eyebrow">05 · Checklist &amp; Filing</div>
+      <h2>Documents &amp; Student Visa Flow</h2>
+      <div class="split-2">
+        <article class="card">
+          <h3>📁 Admission Documents</h3>
+          <ul>
+            <li>Passport copy &amp; Resume</li>
+            <li>10th / 12th / Bachelor's mark sheets &amp; degree certificate</li>
+            <li>SOP &amp; IELTS / TOEFL scorecard</li>
+            <li>LORs (if applicable)</li>
+            <li>GRE / German proficiency / Work Experience (optional / if applicable)</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>🛂 Visa Document Checklist</h3>
+          <ul>
+            <li>Passport &amp; 12th Migration / Leaving Certificate</li>
+            <li>Letter of Acceptance &amp; Tuition Fee Payment Receipt</li>
+            <li>Blocked Account Confirmation &amp; Health / Travel Insurance</li>
+            <li>Academic docs, Resume &amp; Visa SOP</li>
+            <li><strong>APS Certificate</strong> <em>(German Universities only)</em></li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <span class="num">STEP 01</span>
+          <h3>Consular Services Portal</h3>
+          <p>Apply online on the German <strong>Consular Services Portal</strong> (<strong>digital.diplo.de</strong>) for preliminary document review.</p>
+        </div>
+        <div class="step">
+          <span class="num">STEP 02</span>
+          <h3>Schedule Biometrics Appointment</h3>
+          <p><strong>German Universities (with APS):</strong> Book at <strong>VFS Global</strong>.<br><strong>Non-German Institutions (without APS):</strong> Book at the <strong>German Consulate / Embassy</strong>.</p>
+        </div>
+        <div class="step">
+          <span class="num">STEP 03</span>
+          <h3>Receive Visa &amp; Passport</h3>
+          <p>Receive your German student visa decision and passport via courier or collection.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- WhatsApp CTA -->
+    <section>
+      <div class="cta-box">
+        <div class="cta-content">
+          <div class="eyebrow">Ready to Apply to Germany?</div>
+          <h2>Get Free Germany Admissions, APS &amp; Visa Help</h2>
+          <p class="sub" style="margin-bottom:0;">
+            Message PathGo Overseas directly on WhatsApp (<strong>+91 79972 74552</strong>) for German &amp; Non-German university shortlisting, APS verification, Blocked Account setup, and visa filing.
+          </p>
+        </div>
+        <a class="btn btn-whatsapp" href="https://wa.me/917997274552?text=Hi%20PathGo%20Overseas!%20I%20want%20free%20counseling%20for%20Study%20in%20Germany." target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.12c-.25.7-1.44 1.33-2 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.38.79-.38h.57c.18 0 .43-.07.67.51.25.6.85 2.07.92 2.22.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.17-.32.39-.45.52-.15.15-.31.31-.13.61.18.3.79 1.31 1.7 2.12 1.17 1.04 2.16 1.37 2.46 1.52.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.34.08.12.08.7-.17 1.4z"/></svg>
+          Chat on WhatsApp · +91 79972 74552
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="brand">
+        <div class="logo-frame"><img src="assets/logo.png" alt="PathGo Overseas Logo"></div>
+        <span><strong>PathGo Overseas</strong> · Study in Germany Guide</span>
+      </div>
+      <a href="https://wa.me/917997274552" target="_blank" rel="noopener noreferrer">WhatsApp: +91 79972 74552 · Back to Home</a>
+    </div>
+  </footer>
+</body>
+</html>

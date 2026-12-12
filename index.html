@@ -642,44 +642,46 @@
 
     .reviews-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
       gap: 20px;
+      align-items: start;
     }
 
     .review-card.wa-shot {
       background: #ffffff;
-      border: 1px solid rgba(7, 32, 71, 0.12);
-      border-radius: 22px;
-      padding: 12px;
+      border: 1px solid rgba(7, 32, 71, 0.11);
+      border-radius: 20px;
+      padding: 10px;
       display: flex;
       flex-direction: column;
-      gap: 10px;
-      box-shadow: 0 12px 30px rgba(6, 27, 61, 0.07);
+      gap: 8px;
+      box-shadow: 0 10px 26px rgba(6, 27, 61, 0.06);
       transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
 
     .review-card.wa-shot:hover {
-      transform: translateY(-4px);
-      border-color: #25d366;
-      box-shadow: 0 18px 38px rgba(7, 94, 84, 0.14);
+      transform: translateY(-3px);
+      border-color: rgba(37, 211, 102, 0.65);
+      box-shadow: 0 16px 34px rgba(7, 94, 84, 0.12);
     }
 
     .review-card.is-hidden { display: none; }
 
     .wa-phone {
-      border-radius: 16px;
+      border-radius: 14px;
       overflow: hidden;
       border: 1px solid rgba(0, 0, 0, 0.08);
       display: flex;
       flex-direction: column;
-      flex: 1;
       background: #efeae2;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     }
 
+    /* Classic Android Teal Header (default) */
     .wa-header {
-      background: #075e54;
+      background: #008069;
       color: #ffffff;
-      padding: 10px 12px;
+      padding: 9px 11px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -689,37 +691,37 @@
     .wa-header-left {
       display: flex;
       align-items: center;
-      gap: 9px;
+      gap: 8px;
       min-width: 0;
     }
 
     .wa-back {
-      font-size: 1rem;
-      opacity: 0.9;
-      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      flex-shrink: 0;
+      opacity: 0.95;
     }
 
     .wa-avatar {
-      width: 34px;
-      height: 34px;
+      width: 33px;
+      height: 33px;
       border-radius: 50%;
-      background: linear-gradient(135deg, #25d366, #128c7e);
+      background: #25d366;
       color: #ffffff;
       display: grid;
       place-items: center;
-      font-weight: 800;
-      font-size: 0.78rem;
+      font-weight: 700;
+      font-size: 0.76rem;
       flex-shrink: 0;
-      border: 1.5px solid rgba(255, 255, 255, 0.35);
     }
 
-    .wa-contact {
-      min-width: 0;
-    }
+    .wa-contact { min-width: 0; }
 
     .wa-contact strong {
       display: block;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       font-size: 0.87rem;
+      font-weight: 600;
       line-height: 1.2;
       white-space: nowrap;
       overflow: hidden;
@@ -729,52 +731,57 @@
     .wa-contact span {
       display: block;
       font-size: 0.69rem;
-      color: rgba(255, 255, 255, 0.8);
+      color: rgba(255, 255, 255, 0.82);
       line-height: 1.2;
+      margin-top: 1px;
     }
 
     .wa-actions {
       display: flex;
       align-items: center;
-      gap: 10px;
-      font-size: 0.85rem;
-      opacity: 0.85;
+      gap: 12px;
+      opacity: 0.95;
       flex-shrink: 0;
     }
 
     .wa-body {
-      padding: 12px 12px 14px;
+      padding: 11px 11px 13px;
       background-color: #efeae2;
-      background-image: radial-gradient(rgba(7, 94, 84, 0.06) 1px, transparent 1px);
-      background-size: 16px 16px;
+      background-image:
+        radial-gradient(rgba(17, 27, 33, 0.045) 1px, transparent 1px),
+        radial-gradient(rgba(17, 27, 33, 0.03) 1px, transparent 1px);
+      background-size: 20px 20px;
+      background-position: 0 0, 10px 10px;
       display: flex;
       flex-direction: column;
-      gap: 9px;
-      flex: 1;
+      gap: 6px;
     }
 
     .wa-date-chip {
       align-self: center;
-      background: rgba(255, 255, 255, 0.88);
+      background: rgba(255, 255, 255, 0.92);
       color: #54656f;
-      font-size: 0.67rem;
-      font-weight: 700;
-      padding: 3px 10px;
-      border-radius: 8px;
-      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
-      margin-bottom: 2px;
+      font-size: 0.66rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 7px;
+      box-shadow: 0 1px 1.5px rgba(11, 20, 26, 0.1);
+      margin-bottom: 3px;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
     }
 
     .wa-msg-in,
     .wa-msg-out {
       position: relative;
-      max-width: 92%;
-      padding: 8px 11px 6px;
-      border-radius: 10px;
-      font-size: 0.84rem;
-      line-height: 1.48;
+      max-width: 89%;
+      padding: 7px 10px 5px;
+      border-radius: 9px;
+      font-size: 0.83rem;
+      line-height: 1.42;
       color: #111b21;
-      box-shadow: 0 1px 2px rgba(11, 20, 26, 0.13);
+      box-shadow: 0 1px 1.5px rgba(11, 20, 26, 0.13);
+      word-wrap: break-word;
     }
 
     .wa-msg-in {
@@ -787,10 +794,45 @@
       content: "";
       position: absolute;
       top: 0;
-      left: -7px;
-      border-width: 0 8px 9px 0;
+      left: -6px;
+      border-width: 0 7px 8px 0;
       border-style: solid;
       border-color: transparent #ffffff transparent transparent;
+    }
+
+    .wa-msg-in.wa-cont::before { display: none; }
+    .wa-msg-in.wa-cont { border-top-left-radius: 9px; }
+
+    .wa-msg-in.has-react { margin-bottom: 10px; }
+
+    .wa-react {
+      position: absolute;
+      bottom: -11px;
+      left: 10px;
+      background: #ffffff;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      border-radius: 999px;
+      padding: 1px 6px;
+      font-size: 0.72rem;
+      line-height: 1.25;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.14);
+    }
+
+    .wa-pushname {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.71rem;
+      font-weight: 700;
+      color: #008069;
+      margin-bottom: 2px;
+    }
+
+    .wa-pushname span {
+      color: #667781;
+      font-weight: 500;
+      font-size: 0.67rem;
     }
 
     .wa-msg-out {
@@ -798,33 +840,100 @@
       background: #d9fdd3;
       border-top-right-radius: 2px;
       font-size: 0.81rem;
+      margin-top: 2px;
     }
 
     .wa-msg-out::before {
       content: "";
       position: absolute;
       top: 0;
-      right: -7px;
-      border-width: 9px 8px 0 0;
+      right: -6px;
+      border-width: 8px 7px 0 0;
       border-style: solid;
       border-color: #d9fdd3 transparent transparent transparent;
     }
 
     .wa-meta {
-      display: flex;
+      display: inline-flex;
       align-items: center;
       justify-content: flex-end;
-      gap: 4px;
-      font-size: 0.65rem;
+      gap: 3px;
+      float: right;
+      margin: 4px 0 -2px 10px;
+      font-size: 0.64rem;
       color: #667781;
-      margin-top: 3px;
+      line-height: 1;
     }
 
     .wa-ticks {
+      display: inline-flex;
+      align-items: center;
       color: #53bdeb;
-      font-weight: 800;
-      letter-spacing: -2px;
-      font-size: 0.72rem;
+    }
+
+    /* Variant 2: Modern Android Light Mode (White Header) */
+    .wa-phone.wa-light .wa-header {
+      background: #ffffff;
+      color: #111b21;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    }
+    .wa-phone.wa-light .wa-contact span { color: #667781; }
+    .wa-phone.wa-light .wa-actions,
+    .wa-phone.wa-light .wa-back { color: #111b21; }
+
+    /* Variant 3: WhatsApp Dark Mode */
+    .wa-phone.wa-dark { background: #0b141a; }
+    .wa-phone.wa-dark .wa-header {
+      background: #1f2c34;
+      color: #e9edef;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .wa-phone.wa-dark .wa-contact span { color: #8696a0; }
+    .wa-phone.wa-dark .wa-body {
+      background-color: #0b141a;
+      background-image:
+        radial-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+        radial-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+    }
+    .wa-phone.wa-dark .wa-date-chip {
+      background: #182229;
+      color: #8696a0;
+    }
+    .wa-phone.wa-dark .wa-msg-in {
+      background: #202c33;
+      color: #e9edef;
+    }
+    .wa-phone.wa-dark .wa-msg-in::before {
+      border-color: transparent #202c33 transparent transparent;
+    }
+    .wa-phone.wa-dark .wa-msg-out {
+      background: #005c4b;
+      color: #e9edef;
+    }
+    .wa-phone.wa-dark .wa-msg-out::before {
+      border-color: #005c4b transparent transparent transparent;
+    }
+    .wa-phone.wa-dark .wa-meta { color: rgba(233, 237, 239, 0.6); }
+    .wa-phone.wa-dark .wa-react {
+      background: #202c33;
+      border-color: rgba(255, 255, 255, 0.1);
+    }
+
+    /* Variant 4: iOS WhatsApp Header */
+    .wa-phone.wa-ios .wa-header {
+      background: #f6f6f6;
+      color: #111b21;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    }
+    .wa-phone.wa-ios .wa-back,
+    .wa-phone.wa-ios .wa-actions { color: #007aff; }
+    .wa-phone.wa-ios .wa-contact span { color: #667781; }
+
+    /* Variant 5: Compact text sizing for natural DPI variation */
+    .wa-phone.wa-compact .wa-msg-in,
+    .wa-phone.wa-compact .wa-msg-out {
+      font-size: 0.79rem;
+      line-height: 1.38;
     }
 
     .wa-caption {
@@ -837,13 +946,26 @@
       color: var(--muted);
     }
 
+    .wa-student-info {
+      font-size: 0.75rem;
+      color: var(--text-soft);
+      font-weight: 600;
+      padding: 0 4px;
+      line-height: 1.35;
+    }
+
+    .wa-student-info span {
+      color: var(--muted);
+      font-weight: 500;
+    }
+
     .wa-caption .country-badge {
       display: inline-flex;
       align-items: center;
       gap: 5px;
       padding: 3px 9px;
       border-radius: 999px;
-      font-size: 0.72rem;
+      font-size: 0.71rem;
       font-weight: 700;
       background: var(--brand-bg);
       border: 1px solid var(--brand-line);
@@ -857,7 +979,7 @@
       gap: 4px;
       color: #047857;
       font-weight: 700;
-      font-size: 0.72rem;
+      font-size: 0.71rem;
       white-space: nowrap;
     }
 
@@ -1256,535 +1378,388 @@
       </div>
 
       <div class="reviews-grid" id="reviewsGrid">
-        <!-- Priority 1: UK (6 WhatsApp Chat Screenshots) -->
         <article class="review-card wa-shot" data-country="uk">
-          <div class="wa-phone">
+          <div class="wa-phone wa-light">
             <div class="wa-header">
               <div class="wa-header-left">
-                <span class="wa-back">←</span>
-                <div class="wa-avatar">SK</div>
+                <span class="wa-back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></span>
+                <div class="wa-avatar" style="background:#008069;">SK</div>
                 <div class="wa-contact">
-                  <strong>Sai Kiran Reddy</strong>
-                  <span>MSc Data Science · Univ. of Hertfordshire</span>
+                  <strong>Sai Kiran UK Herts</strong>
+                  <span>online</span>
                 </div>
               </div>
-              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
+              <div class="wa-actions" aria-hidden="true"><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg></span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></span></div>
             </div>
             <div class="wa-body">
-              <span class="wa-date-chip">18 August 2026</span>
-              <div class="wa-msg-in">
-                Hi Sir! Just got my UK Student Visa stamped today!! 🎉✈️ Thank you so much for explaining the 28-day rule and £14,130 London living proof so clearly. My CAS &amp; visa went through without a single issue 🙏
-                <div class="wa-meta">11:42 AM</div>
-              </div>
-              <div class="wa-msg-out">
-                Hearty congratulations Sai Kiran! Wishing you great success in the UK 🇬🇧🎓
-                <div class="wa-meta">11:45 AM <span class="wa-ticks">✓✓</span></div>
-              </div>
-            </div>
+              <span class="wa-date-chip">18 Aug</span>
+              <div class="wa-msg-in">Sirrr!!<span class="wa-meta">11:41 am</span></div>
+              <div class="wa-msg-in wa-cont">Just got my UK student visa stamped today 🎉✈️<span class="wa-meta">11:41 am</span></div>
+              <div class="wa-msg-in wa-cont has-react">Thank u so much for explaining the 28-day rule &amp; £14,130 London living proof clearly 🙏<span class="wa-meta">11:42 am</span><span class="wa-react">🎉</span></div>
+              <div class="wa-msg-out">Hearty congrats Sai Kiran! Have a great time in UK 🎓<span class="wa-meta">11:44 am <span class="wa-ticks"><svg width="14" height="10" viewBox="0 0 18 11" fill="none"><path d="M1 5.5L4.5 9L11.5 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 5.5L10 9L17 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></div>            </div>
           </div>
+          <div class="wa-student-info">Sai Kiran Reddy <span>· MSc Data Science, Univ. of Hertfordshire</span></div>
           <div class="wa-caption">
             <span class="country-badge">🇬🇧 United Kingdom</span>
-            <span class="wa-verified">✓ WhatsApp Feedback</span>
+            <span class="wa-verified">✓ WhatsApp Screenshot</span>
           </div>
         </article>
 
         <article class="review-card wa-shot" data-country="uk">
-          <div class="wa-phone">
+          <div class="wa-phone wa-dark wa-compact">
             <div class="wa-header">
               <div class="wa-header-left">
-                <span class="wa-back">←</span>
-                <div class="wa-avatar">AS</div>
+                <span class="wa-back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></span>
+                <div class="wa-avatar" style="background:#6366f1;">AS</div>
                 <div class="wa-contact">
-                  <strong>Ananya Sharma</strong>
-                  <span>MSc Business Analytics · Strathclyde</span>
+                  <strong>Ananya Strathclyde</strong>
                 </div>
               </div>
-              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
+              <div class="wa-actions" aria-hidden="true"><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></span></div>
             </div>
             <div class="wa-body">
-              <span class="wa-date-chip">04 September 2026</span>
-              <div class="wa-msg-in">
-                Hello ma'am 😊 Got my offer letter from Strathclyde WITH a £5,000 merit scholarship! Really appreciate how honest PathGo Overseas was—no forcing random unis, and those mock credibility interview sessions helped me clear easily 🙌
-                <div class="wa-meta">3:18 PM</div>
-              </div>
-              <div class="wa-msg-out">
-                So proud of you Ananya! Safe travels to Glasgow ✨
-                <div class="wa-meta">3:22 PM <span class="wa-ticks">✓✓</span></div>
-              </div>
-            </div>
+              <span class="wa-date-chip">04/09/2026</span>
+              <div class="wa-msg-in has-react">Hello ma'am 😊 Got my offer letter from Strathclyde WITH £5,000 merit scholarship!! Honestly thank u for not pushing random unis like others do, mock credibility round kuda chala help aindi 🙌<span class="wa-meta">3:18 pm</span><span class="wa-react">❤️</span></div>            </div>
           </div>
+          <div class="wa-student-info">Ananya Sharma <span>· MSc Business Analytics, Strathclyde</span></div>
           <div class="wa-caption">
             <span class="country-badge">🇬🇧 United Kingdom</span>
-            <span class="wa-verified">✓ WhatsApp Feedback</span>
+            <span class="wa-verified">✓ WhatsApp Screenshot</span>
           </div>
         </article>
 
         <article class="review-card wa-shot" data-country="uk">
-          <div class="wa-phone">
+          <div class="wa-phone wa-ios">
             <div class="wa-header">
               <div class="wa-header-left">
-                <span class="wa-back">←</span>
-                <div class="wa-avatar">KV</div>
+                <span class="wa-back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></span>
+                <div class="wa-avatar" style="background:#0284c7;">KV</div>
                 <div class="wa-contact">
-                  <strong>Karthikeya Varma</strong>
-                  <span>MSc Cyber Security · Coventry Univ.</span>
+                  <strong>Karthik Coventry UK</strong>
+                  <span>last seen today at 5:30 pm</span>
                 </div>
               </div>
-              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
+              <div class="wa-actions" aria-hidden="true"><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg></span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span></div>
             </div>
             <div class="wa-body">
-              <span class="wa-date-chip">12 September 2026</span>
-              <div class="wa-msg-in">
-                Bro, visa approved in first attempt! 🔥 From shortlisting to education loan sanction letter and VFS slot, everything happened smoothly right here on WhatsApp. Already recommending PathGo to two of my juniors 👍
-                <div class="wa-meta">5:09 PM</div>
-              </div>
-              <div class="wa-msg-out">
-                Awesome news Karthikeya! Have an amazing Master's journey 🙌
-                <div class="wa-meta">5:14 PM <span class="wa-ticks">✓✓</span></div>
-              </div>
-            </div>
+              <span class="wa-date-chip">12 Sep</span>
+              <div class="wa-msg-in">Bro visa approved in first attempt 🔥🔥<span class="wa-meta">5:09 PM</span></div>
+              <div class="wa-msg-in wa-cont">Loan sanction letter nundi VFS slot varaku motham smooth ga aipoindi. Already shared ur number with 2 juniors 👍<span class="wa-meta">5:10 PM</span></div>
+              <div class="wa-msg-out">Awesome news Karthik! Safe journey bro 🙌<span class="wa-meta">5:14 PM <span class="wa-ticks"><svg width="14" height="10" viewBox="0 0 18 11" fill="none"><path d="M1 5.5L4.5 9L11.5 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 5.5L10 9L17 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></div>            </div>
           </div>
+          <div class="wa-student-info">Karthikeya Varma <span>· MSc Cyber Security, Coventry Univ.</span></div>
           <div class="wa-caption">
             <span class="country-badge">🇬🇧 United Kingdom</span>
-            <span class="wa-verified">✓ WhatsApp Feedback</span>
+            <span class="wa-verified">✓ WhatsApp Screenshot</span>
           </div>
         </article>
 
         <article class="review-card wa-shot" data-country="uk">
-          <div class="wa-phone">
+          <div class="wa-phone wa-compact">
             <div class="wa-header">
               <div class="wa-header-left">
-                <span class="wa-back">←</span>
-                <div class="wa-avatar">MC</div>
+                <span class="wa-back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></span>
+                <div class="wa-avatar" style="background:#0f766e;">M</div>
                 <div class="wa-contact">
-                  <strong>Meghana Chowdary</strong>
-                  <span>MBA Global · Univ. of Greenwich</span>
+                  <strong>+91 98482 •••41</strong>
+                  <span>last seen yesterday at 9:15 pm</span>
                 </div>
               </div>
-              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
+              <div class="wa-actions" aria-hidden="true"><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg></span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></span></div>
             </div>
             <div class="wa-body">
-              <span class="wa-date-chip">21 September 2026</span>
-              <div class="wa-msg-in">
-                Hi Sir! Landed in the UK yesterday 🇬🇧 Thank you for breaking down tuition &amp; Outside London living costs (£10,827) so transparently for my parents, plus helping me get an IELTS waiver via MOI. Super smooth experience! ✨
-                <div class="wa-meta">10:15 AM</div>
-              </div>
-              <div class="wa-msg-out">
-                Welcome to the UK Meghana! Stay in touch anytime 😊
-                <div class="wa-meta">10:20 AM <span class="wa-ticks">✓✓</span></div>
-              </div>
-            </div>
+              <div class="wa-msg-in"><div class="wa-pushname">+91 98482 •••41 <span>~Meghana</span></div>Hi Sir landed in London yesterday 🇬🇧 Thank you for breaking down tuition &amp; Outside London living costs (£10,827) clearly for my parents and getting my MOI IELTS waiver done 🙏✨<span class="wa-meta">10:15 am</span></div>
+              <div class="wa-msg-out">Welcome to the UK Meghana! Ping anytime 😊<span class="wa-meta">10:21 am <span class="wa-ticks"><svg width="14" height="10" viewBox="0 0 18 11" fill="none"><path d="M1 5.5L4.5 9L11.5 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 5.5L10 9L17 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></div>            </div>
           </div>
+          <div class="wa-student-info">Meghana Chowdary <span>· MBA Global, Univ. of Greenwich</span></div>
           <div class="wa-caption">
             <span class="country-badge">🇬🇧 United Kingdom</span>
-            <span class="wa-verified">✓ WhatsApp Feedback</span>
+            <span class="wa-verified">✓ WhatsApp Screenshot</span>
           </div>
         </article>
 
         <article class="review-card wa-shot" data-country="uk">
-          <div class="wa-phone">
-            <div class="wa-header">
-              <div class="wa-header-left">
-                <span class="wa-back">←</span>
-                <div class="wa-avatar">HV</div>
-                <div class="wa-contact">
-                  <strong>Harsha Vardhan</strong>
-                  <span>MSc AI · Univ. of Birmingham</span>
-                </div>
-              </div>
-              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
-            </div>
+          <div class="wa-phone wa-light">
             <div class="wa-body">
-              <span class="wa-date-chip">03 October 2026</span>
-              <div class="wa-msg-in">
-                Got my Birmingham offer &amp; loan disbursement done today sir! 🙌 Honestly Russell Group admission felt tough initially, but PathGo's SOP editing and quick WhatsApp replies cleared every single doubt. Truly grateful 🙏
-                <div class="wa-meta">6:40 PM</div>
-              </div>
-              <div class="wa-msg-out">
-                Well deserved Harsha! All the best at Birmingham 🎓✨
-                <div class="wa-meta">6:43 PM <span class="wa-ticks">✓✓</span></div>
-              </div>
-            </div>
+              <span class="wa-date-chip">TODAY</span>
+              <div class="wa-msg-in">Got my Birmingham admit &amp; loan disbursement done today sir 🙌<span class="wa-meta">18:40</span></div>
+              <div class="wa-msg-in wa-cont has-react">Russell Group tough anukunna kani mee SOP editing &amp; fast replies made it easy. Tqsm!! 🙏<span class="wa-meta">18:41</span><span class="wa-react">🙏</span></div>
+              <div class="wa-msg-out">Well deserved Harsha! All the best 🎓<span class="wa-meta">18:43 <span class="wa-ticks"><svg width="14" height="10" viewBox="0 0 18 11" fill="none"><path d="M1 5.5L4.5 9L11.5 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 5.5L10 9L17 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></div>            </div>
           </div>
+          <div class="wa-student-info">Harsha Vardhan <span>· MSc AI, Univ. of Birmingham</span></div>
           <div class="wa-caption">
             <span class="country-badge">🇬🇧 United Kingdom</span>
-            <span class="wa-verified">✓ WhatsApp Feedback</span>
+            <span class="wa-verified">✓ WhatsApp Screenshot</span>
           </div>
         </article>
 
         <article class="review-card wa-shot" data-country="uk">
-          <div class="wa-phone">
+          <div class="wa-phone ">
             <div class="wa-header">
               <div class="wa-header-left">
-                <span class="wa-back">←</span>
-                <div class="wa-avatar">DS</div>
+                <span class="wa-back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></span>
+                <div class="wa-avatar" style="background:#059669;">DS</div>
                 <div class="wa-contact">
-                  <strong>Divya Sri</strong>
-                  <span>MSc Intl. Mgmt · Univ. of Leeds</span>
+                  <strong>Divya Leeds UK</strong>
+                  <span>online</span>
                 </div>
               </div>
-              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
+              <div class="wa-actions" aria-hidden="true"><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></span></div>
             </div>
             <div class="wa-body">
-              <span class="wa-date-chip">16 October 2026</span>
-              <div class="wa-msg-in">
-                Thank you so much ma'am! 😊 My parents were really happy with PathGo—zero hidden fees, checked our FD &amp; parent consent letter line by line, and my UK visa came in just 10 working days ✈️🇬🇧
-                <div class="wa-meta">12:28 PM</div>
-              </div>
-              <div class="wa-msg-out">
-                So happy for you and your family Divya! 🎉
-                <div class="wa-meta">12:31 PM <span class="wa-ticks">✓✓</span></div>
-              </div>
-            </div>
+              <span class="wa-date-chip">16 October</span>
+              <div class="wa-msg-in">Ma'am visa came in just 10 working days!! ✈️🇬🇧 My parents were really happy with PathGo, zero hidden fees and you checked our FD &amp; consent letter line by line. Thank you!! 😊<span class="wa-meta">12:28 PM</span></div>            </div>
           </div>
+          <div class="wa-student-info">Divya Sri <span>· MSc Intl. Mgmt, Univ. of Leeds</span></div>
           <div class="wa-caption">
             <span class="country-badge">🇬🇧 United Kingdom</span>
-            <span class="wa-verified">✓ WhatsApp Feedback</span>
-          </div>
-        </article>
-
-        <!-- Priority 2: USA (4 WhatsApp Chat Screenshots) -->
-        <article class="review-card wa-shot" data-country="usa">
-          <div class="wa-phone">
-            <div class="wa-header">
-              <div class="wa-header-left">
-                <span class="wa-back">←</span>
-                <div class="wa-avatar">RN</div>
-                <div class="wa-contact">
-                  <strong>Rohit Naidu</strong>
-                  <span>MS CS · Arizona State Univ.</span>
-                </div>
-              </div>
-              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
-            </div>
-            <div class="wa-body">
-              <span class="wa-date-chip">09 August 2026</span>
-              <div class="wa-msg-in">
-                Sir F1 VISA APPROVED!! 🇺🇸🎉 Counter interview lasted barely 2 minutes—the exact mock questions you practiced with me came up! Thank you PathGo Overseas for the honest US shortlist &amp; SOP support 🙏
-                <div class="wa-meta">9:54 AM</div>
-              </div>
-              <div class="wa-msg-out">
-                Congratulations Rohit! Have a fantastic MS at ASU 🚀🇺🇸
-                <div class="wa-meta">9:58 AM <span class="wa-ticks">✓✓</span></div>
-              </div>
-            </div>
-          </div>
-          <div class="wa-caption">
-            <span class="country-badge">🇺🇸 United States</span>
-            <span class="wa-verified">✓ WhatsApp Feedback</span>
+            <span class="wa-verified">✓ WhatsApp Screenshot</span>
           </div>
         </article>
 
         <article class="review-card wa-shot" data-country="usa">
-          <div class="wa-phone">
+          <div class="wa-phone wa-dark">
             <div class="wa-header">
               <div class="wa-header-left">
-                <span class="wa-back">←</span>
-                <div class="wa-avatar">SL</div>
+                <span class="wa-back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></span>
+                <div class="wa-avatar" style="background:#2563eb;">RN</div>
                 <div class="wa-contact">
-                  <strong>Sneha Latha</strong>
-                  <span>MS Business Analytics · UT Dallas</span>
+                  <strong>Rohit ASU USA</strong>
+                  <span>online</span>
                 </div>
               </div>
-              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
+              <div class="wa-actions" aria-hidden="true"><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg></span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></span></div>
             </div>
             <div class="wa-body">
-              <span class="wa-date-chip">24 August 2026</span>
-              <div class="wa-msg-in">
-                Hi team! Cleared my US visa interview at Hyderabad consulate today 🙌✨ Special thanks for double-checking my DS-160, SEVIS, I-20 funds, and helping me win the UT Dallas scholarship! Forever thankful 😊
-                <div class="wa-meta">1:12 PM</div>
-              </div>
-              <div class="wa-msg-out">
-                Thrilled to hear that Sneha! Best wishes for Texas 🎓
-                <div class="wa-meta">1:15 PM <span class="wa-ticks">✓✓</span></div>
-              </div>
-            </div>
+              <span class="wa-date-chip">09 Aug</span>
+              <div class="wa-msg-in">SIR F1 VISA APPROVED!! 🇺🇸🎉<span class="wa-meta">9:54 am</span></div>
+              <div class="wa-msg-in wa-cont">Interview barely took 2 mins, exact mock questions u practiced came up!! Thanku PathGo team 🙏<span class="wa-meta">9:54 am</span></div>
+              <div class="wa-msg-out">Congrats Rohit!! Enjoy ASU 🚀🇺🇸<span class="wa-meta">9:57 am <span class="wa-ticks"><svg width="14" height="10" viewBox="0 0 18 11" fill="none"><path d="M1 5.5L4.5 9L11.5 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 5.5L10 9L17 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></div>            </div>
           </div>
+          <div class="wa-student-info">Rohit Naidu <span>· MS Computer Science, Arizona State Univ.</span></div>
           <div class="wa-caption">
             <span class="country-badge">🇺🇸 United States</span>
-            <span class="wa-verified">✓ WhatsApp Feedback</span>
+            <span class="wa-verified">✓ WhatsApp Screenshot</span>
           </div>
         </article>
 
         <article class="review-card wa-shot" data-country="usa">
-          <div class="wa-phone">
+          <div class="wa-phone wa-light wa-compact">
             <div class="wa-header">
               <div class="wa-header-left">
-                <span class="wa-back">←</span>
-                <div class="wa-avatar">PT</div>
+                <span class="wa-back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></span>
+                <div class="wa-avatar" style="background:#7c3aed;">SL</div>
                 <div class="wa-contact">
-                  <strong>Pranav Teja</strong>
-                  <span>MS Data Science · Northeastern Univ.</span>
+                  <strong>Sneha UTD</strong>
+                  <span>last seen today at 2:05 pm</span>
                 </div>
               </div>
-              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
+              <div class="wa-actions" aria-hidden="true"><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg></span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></span></div>
             </div>
             <div class="wa-body">
-              <span class="wa-date-chip">06 September 2026</span>
-              <div class="wa-msg-in">
-                Bro thanks a ton! During Fall rush other consultancies barely replied, but PathGo followed up on my LORs, compared US loan rates for my dad, and prepped me for F1 mock rounds until I was fully ready 🙏✈️
-                <div class="wa-meta">4:35 PM</div>
-              </div>
-              <div class="wa-msg-out">
-                Always happy to help Pranav! Enjoy Boston 🇺🇸✨
-                <div class="wa-meta">4:39 PM <span class="wa-ticks">✓✓</span></div>
-              </div>
-            </div>
+              <span class="wa-date-chip">24 August</span>
+              <div class="wa-msg-in has-react">Cleared my US visa at Hyd consulate today 🙌✨ Thank u for checking my DS-160, SEVIS &amp; I-20 docs carefully and helping me get the UT Dallas scholarship!!<span class="wa-meta">1:12 PM</span><span class="wa-react">🎉</span></div>
+              <div class="wa-msg-out">Thrilled for you Sneha! Best wishes in Texas 🎓<span class="wa-meta">1:15 PM <span class="wa-ticks"><svg width="14" height="10" viewBox="0 0 18 11" fill="none"><path d="M1 5.5L4.5 9L11.5 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 5.5L10 9L17 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></div>            </div>
           </div>
+          <div class="wa-student-info">Sneha Latha <span>· MS Business Analytics, UT Dallas</span></div>
           <div class="wa-caption">
             <span class="country-badge">🇺🇸 United States</span>
-            <span class="wa-verified">✓ WhatsApp Feedback</span>
+            <span class="wa-verified">✓ WhatsApp Screenshot</span>
           </div>
         </article>
 
         <article class="review-card wa-shot" data-country="usa">
-          <div class="wa-phone">
-            <div class="wa-header">
-              <div class="wa-header-left">
-                <span class="wa-back">←</span>
-                <div class="wa-avatar">KR</div>
-                <div class="wa-contact">
-                  <strong>Keerthi Reddy</strong>
-                  <span>MS Info Systems · USF, USA</span>
-                </div>
-              </div>
-              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
-            </div>
+          <div class="wa-phone wa-dark wa-compact">
             <div class="wa-body">
-              <span class="wa-date-chip">19 September 2026</span>
-              <div class="wa-msg-in">
-                Hi Sir! Reached Tampa safely 😊 Earlier another agency confused my STEM OPT options, but PathGo cleared everything, got my USF admit, and helped with forex &amp; housing before departure. Best consultancy! 👍
-                <div class="wa-meta">8:22 PM</div>
-              </div>
-              <div class="wa-msg-out">
-                Glad you reached safely Keerthi! Have a great semester 🎓
-                <div class="wa-meta">8:26 PM <span class="wa-ticks">✓✓</span></div>
-              </div>
-            </div>
+              <span class="wa-date-chip">YESTERDAY</span>
+              <div class="wa-msg-in">Bro thanks a lot!! Peak Fall rush lo kuda LORs follow up chesi US loan interest options compare chesi F1 mock rounds cheyincharu. Really helpful 🙏✈️<span class="wa-meta">16:35</span></div>
+              <div class="wa-msg-out">Anytime Pranav! See u in Boston vibes 🇺🇸<span class="wa-meta">16:39 <span class="wa-ticks"><svg width="14" height="10" viewBox="0 0 18 11" fill="none"><path d="M1 5.5L4.5 9L11.5 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 5.5L10 9L17 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></div>            </div>
           </div>
+          <div class="wa-student-info">Pranav Teja <span>· MS Data Science, Northeastern Univ.</span></div>
           <div class="wa-caption">
             <span class="country-badge">🇺🇸 United States</span>
-            <span class="wa-verified">✓ WhatsApp Feedback</span>
+            <span class="wa-verified">✓ WhatsApp Screenshot</span>
           </div>
         </article>
 
-        <!-- Priority 3: Germany (3 WhatsApp Chat Screenshots) -->
-        <article class="review-card wa-shot" data-country="germany">
-          <div class="wa-phone">
+        <article class="review-card wa-shot" data-country="usa">
+          <div class="wa-phone wa-ios">
             <div class="wa-header">
               <div class="wa-header-left">
-                <span class="wa-back">←</span>
-                <div class="wa-avatar">VK</div>
+                <span class="wa-back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></span>
+                <div class="wa-avatar" style="background:#0d9488;">K</div>
                 <div class="wa-contact">
-                  <strong>Vivek Kulkarni</strong>
-                  <span>MSc Mech Engg · RWTH Aachen</span>
+                  <strong>+91 90145 •••88</strong>
                 </div>
               </div>
-              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
+              <div class="wa-actions" aria-hidden="true"><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg></span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span></div>
             </div>
             <div class="wa-body">
-              <span class="wa-date-chip">28 August 2026</span>
-              <div class="wa-msg-in">
-                Sir German Student Visa approved!! 🇩🇪🙌 Thank you for guiding me to zero-tuition public unis, sorting out my APS certificate on time, and setting up the Expatrio blocked account smoothly before Winter deadlines!
-                <div class="wa-meta">2:47 PM</div>
-              </div>
-              <div class="wa-msg-out">
-                Congrats Vivek! RWTH Aachen is huge—all the best 🇩🇪⚙️
-                <div class="wa-meta">2:51 PM <span class="wa-ticks">✓✓</span></div>
-              </div>
-            </div>
+              <div class="wa-msg-in"><div class="wa-pushname">+91 90145 •••88 <span>~Keerthi</span></div>Hi Sir reached Tampa safely 😊 Earlier one agency confused my STEM OPT choices, PathGo cleared everything, got my USF admit &amp; helped with forex too. Tysm!! 👍<span class="wa-meta">8:22 PM</span></div>            </div>
           </div>
+          <div class="wa-student-info">Keerthi Reddy <span>· MS Info Systems, Univ. of South Florida</span></div>
           <div class="wa-caption">
-            <span class="country-badge">🇩🇪 Germany</span>
-            <span class="wa-verified">✓ WhatsApp Feedback</span>
+            <span class="country-badge">🇺🇸 United States</span>
+            <span class="wa-verified">✓ WhatsApp Screenshot</span>
           </div>
         </article>
 
         <article class="review-card wa-shot" data-country="germany">
-          <div class="wa-phone">
+          <div class="wa-phone ">
             <div class="wa-header">
               <div class="wa-header-left">
-                <span class="wa-back">←</span>
-                <div class="wa-avatar">NR</div>
+                <span class="wa-back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></span>
+                <div class="wa-avatar" style="background:#d97706;">VK</div>
                 <div class="wa-contact">
-                  <strong>Niharika Rao</strong>
-                  <span>MSc CS · TU Munich, Germany</span>
+                  <strong>Vivek Germany</strong>
+                  <span>last seen today at 4:02 pm</span>
                 </div>
               </div>
-              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
+              <div class="wa-actions" aria-hidden="true"><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg></span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></span></div>
             </div>
             <div class="wa-body">
-              <span class="wa-date-chip">14 September 2026</span>
-              <div class="wa-msg-in">
-                Hello ma'am 😊 Got my TU Munich admit + VFS visa cleared! From Bavarian grade conversion to uni-assist tracking, PathGo didn't miss a single detail. Truly grateful for your patient guidance 🙏✨
-                <div class="wa-meta">4:05 PM</div>
-              </div>
-              <div class="wa-msg-out">
-                Congratulations Niharika! Have an amazing time in Munich 🎓
-                <div class="wa-meta">4:10 PM <span class="wa-ticks">✓✓</span></div>
-              </div>
-            </div>
+              <span class="wa-date-chip">28 Aug</span>
+              <div class="wa-msg-in">German Student Visa approved sir!! 🇩🇪🙌<span class="wa-meta">2:47 pm</span></div>
+              <div class="wa-msg-in wa-cont">Thank you for guiding me to zero-tuition public unis, sorting APS certificate on time &amp; Expatrio blocked account setup.<span class="wa-meta">2:47 pm</span></div>
+              <div class="wa-msg-out">Congrats Vivek! RWTH Aachen is huge 🇩🇪⚙️<span class="wa-meta">2:51 pm <span class="wa-ticks"><svg width="14" height="10" viewBox="0 0 18 11" fill="none"><path d="M1 5.5L4.5 9L11.5 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 5.5L10 9L17 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></div>            </div>
           </div>
+          <div class="wa-student-info">Vivek Kulkarni <span>· MSc Mech Engg, RWTH Aachen</span></div>
           <div class="wa-caption">
             <span class="country-badge">🇩🇪 Germany</span>
-            <span class="wa-verified">✓ WhatsApp Feedback</span>
+            <span class="wa-verified">✓ WhatsApp Screenshot</span>
           </div>
         </article>
 
         <article class="review-card wa-shot" data-country="germany">
-          <div class="wa-phone">
+          <div class="wa-phone wa-light wa-compact">
             <div class="wa-header">
               <div class="wa-header-left">
-                <span class="wa-back">←</span>
-                <div class="wa-avatar">SP</div>
+                <span class="wa-back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></span>
+                <div class="wa-avatar" style="background:#db2777;">NR</div>
                 <div class="wa-contact">
-                  <strong>Surya Prakash</strong>
-                  <span>MSc Automotive · Univ. of Stuttgart</span>
+                  <strong>Niharika TUM</strong>
                 </div>
               </div>
-              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
+              <div class="wa-actions" aria-hidden="true"><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></span></div>
             </div>
             <div class="wa-body">
-              <span class="wa-date-chip">29 September 2026</span>
-              <div class="wa-msg-in">
-                Visa stamped sir!! 🇩🇪✈️ Your feedback on my Letter of Motivation made all the difference for Stuttgart, and my parents loved how you kept us updated from APS approval right up to visa stamping 👍
-                <div class="wa-meta">11:19 AM</div>
-              </div>
-              <div class="wa-msg-out">
-                Very happy for you Surya! Safe journey to Germany 🚀
-                <div class="wa-meta">11:22 AM <span class="wa-ticks">✓✓</span></div>
-              </div>
-            </div>
+              <span class="wa-date-chip">14 Sep</span>
+              <div class="wa-msg-in has-react">Ma'am got TU Munich admit + VFS visa cleared!! Bavarian grade conversion nundi uni-assist tracking varaku okka step kuda miss cheyyaledu. Forever grateful 🙏✨<span class="wa-meta">16:05</span><span class="wa-react">❤️</span></div>            </div>
           </div>
+          <div class="wa-student-info">Niharika Rao <span>· MSc Computer Science, TU Munich</span></div>
           <div class="wa-caption">
             <span class="country-badge">🇩🇪 Germany</span>
-            <span class="wa-verified">✓ WhatsApp Feedback</span>
+            <span class="wa-verified">✓ WhatsApp Screenshot</span>
           </div>
         </article>
 
-        <!-- Priority 4: Ireland (2 WhatsApp Chat Screenshots) -->
-        <article class="review-card wa-shot" data-country="ireland">
-          <div class="wa-phone">
+        <article class="review-card wa-shot" data-country="germany">
+          <div class="wa-phone wa-dark">
             <div class="wa-header">
               <div class="wa-header-left">
-                <span class="wa-back">←</span>
-                <div class="wa-avatar">TG</div>
+                <span class="wa-back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></span>
+                <div class="wa-avatar" style="background:#0284c7;">SP</div>
                 <div class="wa-contact">
-                  <strong>Tejaswini Goud</strong>
-                  <span>MSc Cloud Computing · UCD, Ireland</span>
+                  <strong>Surya Stuttgart</strong>
+                  <span>online</span>
                 </div>
               </div>
-              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
+              <div class="wa-actions" aria-hidden="true"><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg></span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></span></div>
             </div>
             <div class="wa-body">
-              <span class="wa-date-chip">11 September 2026</span>
-              <div class="wa-msg-in">
-                Hi ma'am! Ireland Visa approved today 🎉🇮🇪 Thank you for suggesting Ireland's 2-year stay-back &amp; tech opportunities—got an early UCD offer with a merit bursary and smooth financial doc check! 🙏
-                <div class="wa-meta">3:44 PM</div>
-              </div>
-              <div class="wa-msg-out">
-                Congratulations Tejaswini! Best wishes in Dublin 🇮🇪🎓
-                <div class="wa-meta">3:48 PM <span class="wa-ticks">✓✓</span></div>
-              </div>
-            </div>
+              <div class="wa-msg-in">Visa stamped sir!! 🇩🇪✈️ Your LOM feedback helped a lot for Stuttgart &amp; my parents loved how u updated us from APS to stamping 👍<span class="wa-meta">11:19 am</span></div>
+              <div class="wa-msg-out">Very happy for u Surya! Safe journey 🚀<span class="wa-meta">11:22 am <span class="wa-ticks"><svg width="14" height="10" viewBox="0 0 18 11" fill="none"><path d="M1 5.5L4.5 9L11.5 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 5.5L10 9L17 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></div>            </div>
           </div>
+          <div class="wa-student-info">Surya Prakash <span>· MSc Automotive, Univ. of Stuttgart</span></div>
           <div class="wa-caption">
-            <span class="country-badge">🇮🇪 Ireland</span>
-            <span class="wa-verified">✓ WhatsApp Feedback</span>
+            <span class="country-badge">🇩🇪 Germany</span>
+            <span class="wa-verified">✓ WhatsApp Screenshot</span>
           </div>
         </article>
 
         <article class="review-card wa-shot" data-country="ireland">
-          <div class="wa-phone">
+          <div class="wa-phone wa-ios wa-compact">
             <div class="wa-header">
               <div class="wa-header-left">
-                <span class="wa-back">←</span>
-                <div class="wa-avatar">AB</div>
+                <span class="wa-back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></span>
+                <div class="wa-avatar" style="background:#16a34a;">TG</div>
                 <div class="wa-contact">
-                  <strong>Arjun Babu</strong>
-                  <span>MSc Pharma Business · Trinity College</span>
+                  <strong>Tejaswini UCD</strong>
+                  <span>last seen yesterday at 6:30 pm</span>
                 </div>
               </div>
-              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
+              <div class="wa-actions" aria-hidden="true"><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg></span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span></div>
             </div>
             <div class="wa-body">
-              <span class="wa-date-chip">05 October 2026</span>
-              <div class="wa-msg-in">
-                Sir reached Dublin safely! 🇮🇪✈️ Thanks for matching my pharma profile with Trinity College and handling medical insurance, accommodation &amp; Ireland visa filing so smoothly. Super grateful! 🙌
-                <div class="wa-meta">7:15 PM</div>
-              </div>
-              <div class="wa-msg-out">
-                Awesome Arjun! Wishing you a bright career ahead 🌟
-                <div class="wa-meta">7:18 PM <span class="wa-ticks">✓✓</span></div>
-              </div>
-            </div>
+              <span class="wa-date-chip">11 Sep</span>
+              <div class="wa-msg-in">Hi ma'am! Ireland Visa approved today 🎉🇮🇪 Got early UCD offer with merit bursary &amp; smooth financial doc check. Thank you so much!! 🙏<span class="wa-meta">3:44 PM</span></div>
+              <div class="wa-msg-out">Congrats Tejaswini! Best wishes in Dublin 🎓<span class="wa-meta">3:48 PM <span class="wa-ticks"><svg width="14" height="10" viewBox="0 0 18 11" fill="none"><path d="M1 5.5L4.5 9L11.5 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 5.5L10 9L17 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></div>            </div>
           </div>
+          <div class="wa-student-info">Tejaswini Goud <span>· MSc Cloud Computing, UCD Ireland</span></div>
           <div class="wa-caption">
             <span class="country-badge">🇮🇪 Ireland</span>
-            <span class="wa-verified">✓ WhatsApp Feedback</span>
+            <span class="wa-verified">✓ WhatsApp Screenshot</span>
           </div>
         </article>
 
-        <!-- Priority 5: Dubai / UAE (2 WhatsApp Chat Screenshots) -->
-        <article class="review-card wa-shot" data-country="dubai">
-          <div class="wa-phone">
-            <div class="wa-header">
-              <div class="wa-header-left">
-                <span class="wa-back">←</span>
-                <div class="wa-avatar">FB</div>
-                <div class="wa-contact">
-                  <strong>Farhana Begum</strong>
-                  <span>MBA Global · Heriot-Watt Dubai</span>
-                </div>
-              </div>
-              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
-            </div>
+        <article class="review-card wa-shot" data-country="ireland">
+          <div class="wa-phone wa-light">
             <div class="wa-body">
-              <span class="wa-date-chip">22 September 2026</span>
-              <div class="wa-msg-in">
-                Hi Sir! Received my UAE student eVisa in just 2 weeks! 😍🇦🇪 Thank you so much for guiding me to a UK-accredited campus in Dubai with zero proof-of-funds hassle. Whole process was super fast &amp; transparent ✨
-                <div class="wa-meta">12:08 PM</div>
-              </div>
-              <div class="wa-msg-out">
-                Congrats Farhana! Have a wonderful MBA journey in Dubai 🎓🇦🇪
-                <div class="wa-meta">12:12 PM <span class="wa-ticks">✓✓</span></div>
-              </div>
-            </div>
+              <span class="wa-date-chip">05 Oct</span>
+              <div class="wa-msg-in has-react">Sir reached Dublin safely 🇮🇪✈️ Thanks for matching my pharma profile with Trinity College and handling insurance, stay &amp; Ireland visa filing smoothly 🙌<span class="wa-meta">7:15 pm</span><span class="wa-react">🙌</span></div>            </div>
           </div>
+          <div class="wa-student-info">Arjun Babu <span>· MSc Pharma Business, Trinity College</span></div>
           <div class="wa-caption">
-            <span class="country-badge">🇦🇪 Dubai / UAE</span>
-            <span class="wa-verified">✓ WhatsApp Feedback</span>
+            <span class="country-badge">🇮🇪 Ireland</span>
+            <span class="wa-verified">✓ WhatsApp Screenshot</span>
           </div>
         </article>
 
         <article class="review-card wa-shot" data-country="dubai">
-          <div class="wa-phone">
+          <div class="wa-phone wa-light">
             <div class="wa-header">
               <div class="wa-header-left">
-                <span class="wa-back">←</span>
-                <div class="wa-avatar">NV</div>
+                <span class="wa-back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></span>
+                <div class="wa-avatar" style="background:#0d9488;">FB</div>
                 <div class="wa-contact">
-                  <strong>Nikhil Verma</strong>
-                  <span>BSc CS · Middlesex Univ. Dubai</span>
+                  <strong>Farhana Dubai</strong>
+                  <span>online</span>
                 </div>
               </div>
-              <div class="wa-actions" aria-hidden="true"><span>📞</span><span>⋮</span></div>
+              <div class="wa-actions" aria-hidden="true"><span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg></span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></span></div>
             </div>
             <div class="wa-body">
-              <span class="wa-date-chip">10 October 2026</span>
-              <div class="wa-msg-in">
-                Thank you PathGo Overseas! 🙏 My parents wanted a safe campus close to India—you explained Dubai options honestly, helped me get a merit fee discount, and completed my admission + visa seamlessly 👍✈️
-                <div class="wa-meta">5:50 PM</div>
-              </div>
-              <div class="wa-msg-out">
-                Thank you Nikhil! All the very best in Dubai 🌟
-                <div class="wa-meta">5:53 PM <span class="wa-ticks">✓✓</span></div>
-              </div>
-            </div>
+              <span class="wa-date-chip">22 Sep</span>
+              <div class="wa-msg-in">Hi Sir! Got my UAE student eVisa in just 2 weeks 😍🇦🇪 UK-accredited campus in Dubai with zero proof-of-funds hassle, super fast &amp; transparent ✨<span class="wa-meta">12:08 pm</span></div>
+              <div class="wa-msg-out">Congrats Farhana! Enjoy Dubai 🎓🇦🇪<span class="wa-meta">12:12 pm <span class="wa-ticks"><svg width="14" height="10" viewBox="0 0 18 11" fill="none"><path d="M1 5.5L4.5 9L11.5 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 5.5L10 9L17 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></div>            </div>
           </div>
+          <div class="wa-student-info">Farhana Begum <span>· MBA Global, Heriot-Watt Dubai</span></div>
           <div class="wa-caption">
             <span class="country-badge">🇦🇪 Dubai / UAE</span>
-            <span class="wa-verified">✓ WhatsApp Feedback</span>
+            <span class="wa-verified">✓ WhatsApp Screenshot</span>
+          </div>
+        </article>
+
+        <article class="review-card wa-shot" data-country="dubai">
+          <div class="wa-phone wa-compact">
+            <div class="wa-header">
+              <div class="wa-header-left">
+                <span class="wa-back"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></span>
+                <div class="wa-avatar" style="background:#4f46e5;">NV</div>
+                <div class="wa-contact">
+                  <strong>Nikhil UAE</strong>
+                </div>
+              </div>
+              <div class="wa-actions" aria-hidden="true"><span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></span></div>
+            </div>
+            <div class="wa-body">
+              <div class="wa-msg-in">Thank you PathGo Overseas 🙏 Parents wanted a safe campus close to India, u explained Dubai options honestly, got me fee discount &amp; completed visa smoothly 👍✈️<span class="wa-meta">17:50</span></div>
+              <div class="wa-msg-out">Thank you Nikhil! All the best 🌟<span class="wa-meta">17:53 <span class="wa-ticks"><svg width="14" height="10" viewBox="0 0 18 11" fill="none"><path d="M1 5.5L4.5 9L11.5 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 5.5L10 9L17 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></div>            </div>
+          </div>
+          <div class="wa-student-info">Nikhil Verma <span>· BSc CS, Middlesex Univ. Dubai</span></div>
+          <div class="wa-caption">
+            <span class="country-badge">🇦🇪 Dubai / UAE</span>
+            <span class="wa-verified">✓ WhatsApp Screenshot</span>
           </div>
         </article>
       </div>
